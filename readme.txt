@@ -113,6 +113,18 @@ To hide the WooCommerce price just click on Theme Addons > Then click on Addons 
 You're more than welcome! we are ready to solve your issue. you can ask the query here.
 https://wordpress.org/support/plugin/unlimited-theme-addons
 
+== External services ==
+
+**Appsero** helps us learn how the plugin is used.
+
+* If an administrator allows tracking in the notice of the plugin, it sends this once a week: site address, site name and language, name of an administrator, admin email address, IP address, server and WordPress details, number of users, and number of active and inactive plugins.
+* If you send the feedback form that opens when you deactivate the plugin, it sends the same details with your reason, also when tracking is off.
+* If you say no to tracking, it may send one message that tracking was skipped, with an anonymous ID of the site.
+
+To find the IP address of your server, it asks icanhazip.com, a service of Cloudflare. Appsero: [terms](https://appsero.com/terms-and-conditions/), [privacy policy](https://appsero.com/privacy-policy/). Cloudflare: [terms](https://www.cloudflare.com/website-terms/), [privacy policy](https://www.cloudflare.com/privacypolicy/).
+
+**GitHub** hosts the news for the "Latest from CodePopular" box on the dashboard. When an administrator opens the dashboard, the plugin loads the news file from raw.githubusercontent.com, normally at most once every two hours. GitHub sees the IP address of your server and, as with every WordPress request, your WordPress version and site address. GitHub: [terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), [privacy policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
 == Screenshots ==
 1. Plugin Dasbhoard.
 2. Elementor Template Shortcode.

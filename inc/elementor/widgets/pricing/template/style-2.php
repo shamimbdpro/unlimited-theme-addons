@@ -7,7 +7,7 @@
 
    <h4 <?php echo $this->get_render_attribute_string('title'); ?>><?php echo esc_html($pricing_title); //phpcs:ignore ?></h4>
    <h2 <?php echo $this->get_render_attribute_string('price'); //phpcs:ignore ?>>
-      <span class="uta-currency"><?php echo $settings['currency']; ?></span><?php echo esc_html($settings['price']); //phpcs:ignore ?>
+      <span class="uta-currency"><?php echo esc_html( $settings['currency'] ); ?></span><?php echo esc_html($settings['price']); //phpcs:ignore ?>
   
       <?php if ( 'none' !== $settings['package'] ) : ?>
       / <span class="uta-pricing-package" <?php echo esc_html($this->get_render_attribute_string('package')); ?>><?php echo esc_html($settings['package']); ?></span>
