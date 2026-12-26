@@ -1,0 +1,24 @@
+# Files that do not go to WordPress.org (used by the 10up deploy action).
+# .wordpress-org is copied to SVN assets/ by the deploy action, not into trunk.
+/.wordpress-org
+/.git
+/.github
+/.gitignore
+/.gitattributes
+/.distignore
+/node_modules
+/generated-plugins
+/README.md
+/gulpfile.js
+/package.json
+/package-lock.json
+/phpcs.xml
+/composer.json
+/composer.lock
+/vendor/bin
+/vendor/appsero/client/.editorconfig
+/vendor/appsero/client/.github
+/vendor/appsero/client/.gitignore
+/vendor/appsero/client/.php-cs-fixer.dist.php
+/vendor/appsero/client/phpcs.xml.dist
+.DS_Store
