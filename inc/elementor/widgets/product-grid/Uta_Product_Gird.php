@@ -28,12 +28,9 @@ class Uta_Product_Grid extends Widget_Base
      * 
      * @return string
      */
-    // public function get_style_depends()
-    // {
-    //     $styles = ['uta-product-grid'];
-
-    //     return $styles;
-    // }
+    public function get_style_depends(): array {
+        return [ 'uta-product-grid' ];
+    }
 
     /**
      * Widget script.
@@ -640,5 +637,3 @@ class Uta_Product_Grid extends Widget_Base
         echo $html; //phpcs:ignore
     }
 }
-
-Plugin::instance()->widgets_manager->register_widget_type(new Uta_Product_Grid());

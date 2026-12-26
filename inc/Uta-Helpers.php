@@ -1,5 +1,9 @@
 <?php
 
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
+
 /**
  * Class Uta_helpers
  */
@@ -18,23 +22,6 @@ class Uta_helpers{
     public function init(){
         // Add plugin option name in admin top bar.
         add_action('admin_bar_menu', [ $this, 'uta_admin_top_bar_option' ], 2000);
-        // WooCommerce rating mockup.
-        add_filter( 'woocommerce_product_get_rating_html', [ $this, 'uta_ratings_markup' ] , 10, 3 );
-    }
-
-    /**
-     * @param $html
-     * @param $rating
-     * @param $count
-     * @return string
-     */
-    public function uta_ratings_markup( $html, $rating, $count ) {
-        if ( 0 == $rating ) {
-            $html  = '<div class="star-rating">';
-            $html .= wc_get_star_rating_html( $rating, $count );
-            $html .= '</div>';
-        }
-        return $html;
     }
 
     /**
@@ -106,11 +93,14 @@ class Uta_helpers{
      */
     public function uta_admin_top_bar_option() {
         global $wp_admin_bar;
+        if ( ! current_user_can( 'manage_options' ) ) {
+            return;
+        }
         $menu_id = 'unlimited-theme-addons';
         $wp_admin_bar->add_menu(array(
 			'id' => $menu_id,
 			'title' => __('Theme Addons', 'unlimited-theme-addons'),
-			'href' => admin_url() .'/admin.php?page=unlimited-theme-addons',
+			'href' => admin_url( 'admin.php?page=unlimited-theme-addons' ),
 		));
     }
 

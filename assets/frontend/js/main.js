@@ -1,13 +1,21 @@
 (function($) {
     "use strict";
+    // Each library is loaded only on pages with a widget that needs it, and possibly after this
+    // file, so wait for the page and check before using one.
+    $(function() {
+
     // Popup Video
-    $('.uta-popup-video,.uta-popup-url').magnificPopup({
-        disableOn: 700,
-        type: 'iframe',
-        mainClass: 'mfp-fade',
-        removalDelay: 160,
-        preloader: false,
-        fixedContentPos: false
+    if ($.fn.magnificPopup) {
+        $('.uta-popup-video,.uta-popup-url').magnificPopup({
+            disableOn: 700,
+            type: 'iframe',
+            mainClass: 'mfp-fade',
+            removalDelay: 160,
+            preloader: false,
+            fixedContentPos: false
+        });
+    }
+
     });
 
     // Elementor frontend support for Testimonial.
@@ -31,35 +39,22 @@
     });
 
 
-     // Elementor frontend support for Image Comparison.
-    $(window).on('elementor/frontend/init', function(){
-        elementorFrontend.hooks.addAction('frontend/element_ready/uta-twentytwenty.default', function ($scope, $) {
-            var before_text = $scope.find('.before_text').text();
-            var after_text = $scope.find('.after_text').text();
-            $(".uta-twentytwenty[data-orientation='vertical']").twentytwenty({
-                'before_label' : before_text,
-                'after_label'  : after_text,
-                'orientation': 'vertical'
+    // Elementor frontend support for Image Comparison.
+    $(window).on('elementor/frontend/init', function() {
+        elementorFrontend.hooks.addAction('frontend/element_ready/uta-twentytwenty.default', function($scope, $) {
+            $scope.find('.uta-twentytwenty').each(function() {
+                if ($(this).find('.twentytwenty-overlay').length) {
+                    return;
+                }
+                var vertical = 'vertical' === $(this).attr('data-orientation');
+                $(this).twentytwenty({
+                    'before_label': $scope.find('.before_text').first().text(),
+                    'after_label': $scope.find('.after_text').first().text(),
+                    'orientation': vertical ? 'vertical' : 'horizontal'
+                });
             });
         });
     });
-
-
-    $(window).on('elementor/frontend/init', function(){
-        elementorFrontend.hooks.addAction('frontend/element_ready/uta-twentytwenty.default', function ($scope, $) {
-            var before_text = $scope.find('.before_text').text();
-            var after_text = $scope.find('.after_text').text();
-            $(".uta-twentytwenty[data-orientation!='vertical']").twentytwenty({
-                'before_label' : before_text,
-                'after_label'  : after_text
-            });
-        });
-    });
-
-    $(".uta-twentytwenty[data-orientation!='vertical']").twentytwenty();
-    $(".uta-twentytwenty[data-orientation='vertical']").twentytwenty({orientation: 'vertical'});
-
- 
 
 
  // Jquery Counter Up.
@@ -81,6 +76,10 @@
 
         $(".uta-accordion li.active .accordion-body").slideDown(100);
         $('.uta-accordion li').click(function(e) {
+            // Links, videos and forms inside an open item must keep working.
+            if ($(e.target).closest('.accordion-body').length) {
+                return;
+            }
             e.preventDefault();
 
            let dataID = $(this).parent().attr('id');

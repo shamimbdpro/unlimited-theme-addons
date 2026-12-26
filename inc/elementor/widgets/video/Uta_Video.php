@@ -24,12 +24,9 @@ class Uta_Video extends Widget_Base
     * 
     * @return string
     */
-   // public function get_style_depends()
-   // {
-   //    $styles = ['magnific-popup','uta-video'];
-
-   //    return $styles;
-   // }
+    public function get_style_depends(): array {
+        return [ 'magnific-popup', 'uta-video' ];
+    }
 
    /**
     * Widget script.
@@ -127,4 +124,3 @@ class Uta_Video extends Widget_Base
 <?php
    }
 }
-Plugin::instance()->widgets_manager->register_widget_type(new Uta_Video());

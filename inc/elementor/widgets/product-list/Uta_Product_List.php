@@ -29,12 +29,9 @@ class Uta_Product_List extends Widget_Base
      * 
      * @return string
      */
-    // public function get_style_depends()
-    // {
-    //     $styles = ['uta-product-list'];
-
-    //     return $styles;
-    // }
+    public function get_style_depends(): array {
+        return [ 'uta-product-list' ];
+    }
 
     /**
      * Widget script.
@@ -692,5 +689,3 @@ class Uta_Product_List extends Widget_Base
         echo $html; //phpcs:ignore
     }
 }
-
-Plugin::instance()->widgets_manager->register_widget_type(new Uta_Product_List());

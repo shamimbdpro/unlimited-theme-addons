@@ -43,12 +43,9 @@ class Uta_CounterUP extends Widget_Base
      *
      * @return string
      */
-    // public function get_style_depends()
-    // {
-    //     $styles = ['uta-odometer', 'uta-counter-up'];
-
-    //     return $styles;
-    // }
+    public function get_style_depends(): array {
+        return [ 'font-awesome', 'uta-odometer', 'uta-counter-up' ];
+    }
 
     /**
      * Widget script.
@@ -511,5 +508,3 @@ class Uta_CounterUP extends Widget_Base
 <?php
     }
 }
-
-Plugin::instance()->widgets_manager->register_widget_type(new Uta_CounterUP());

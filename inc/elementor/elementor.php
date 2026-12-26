@@ -28,20 +28,21 @@ class Unlimited_Theme_Addons
         );
     }
 
-    public function register_controls() {
+    public function register_controls( $controls_manager ) {
 
         // Include Controls
         require UTA_PLUGIN_PATH . 'inc/elementor/query.php';
 
         // Register Controls
-        \Elementor\Plugin::instance()->controls_manager->register_control( 'uta-query', new Control_Query() );
+        $controls_manager->register( new Control_Query() );
     }
 
     public function register_hooks() {
         add_action('elementor/elements/categories_registered', array( $this, 'uta_add_elementor_widget_categories' ));
-        add_action( 'elementor/controls/controls_registered', [ $this, 'register_controls' ] );
-        add_action('elementor/widgets/widgets_registered', array( $this, 'widgets_registered' ));
-        add_action('wp_enqueue_scripts', array( $this, 'load_css_and_js' ));
+        add_action( 'elementor/controls/register', [ $this, 'register_controls' ] );
+        add_action('elementor/widgets/register', array( $this, 'widgets_registered' ));
+        // Only registers the files. Each widget loads its own on the pages that use it.
+        add_action('wp_enqueue_scripts', array( $this, 'load_css_and_js' ), 5);
         if ( is_admin() ) {
             if ( ! empty($_REQUEST['action']) && 'elementor' === $_REQUEST['action'] ) {
                 add_action('init', [ $this, 'load_wc_hooks' ], 5);
@@ -174,7 +175,7 @@ class Unlimited_Theme_Addons
         // Product Grid.
         wp_register_style(
             'uta-product-grid',
-            UTA_PLUGIN_URL . 'assets/frontend/css/product-grid.css',
+            UTA_PLUGIN_URL . 'assets/frontend/css/product-grid.min.css',
             array(),
             UTA_PLUGIN_VERSION
         );
@@ -289,7 +290,7 @@ class Unlimited_Theme_Addons
         wp_register_script(
             'uta-twentytwenty',
             UTA_PLUGIN_URL . 'assets/frontend/js/library/twentytwenty/jquery.twentytwenty.min.js',
-            array( 'jquery' ),
+            array( 'jquery', 'uta-jquery-event-move' ),
             UTA_PLUGIN_VERSION,
             true
         );
@@ -298,181 +299,31 @@ class Unlimited_Theme_Addons
         wp_register_script(
             'uta-main',
             UTA_PLUGIN_URL . 'assets/frontend/js/main.js',
-            array( 'jquery', 'uta-magnific-popup', 'uta-slick', 'uta-jquery-event-move', 'uta-twentytwenty', 'uta-jquery-appear', 'uta-odometer' ),
+            array( 'jquery' ),
             UTA_PLUGIN_VERSION,
             true
         );
-
-        $widget_list = get_option('unlimited_theme_addons_active_widgets') == ! '' ? get_option('unlimited_theme_addons_active_widgets') : array();
-
-        if ( array_key_exists('accordion', $widget_list) && 'off' !== $widget_list['accordion'] || empty($widget_list['accordion']) ) {
-            wp_enqueue_style('uta-accordion');
-        }
-
-        if ( array_key_exists('blockquote', $widget_list) && 'off' !== $widget_list['blockquote'] || empty($widget_list['blockquote']) ) {
-            wp_enqueue_style('uta-blockquote');
-        }
-
-        if ( array_key_exists('blog', $widget_list) && 'off' !== $widget_list['blog'] || empty($widget_list['blog']) ) {
-            wp_enqueue_style('uta-blog');
-        }
-
-        if ( array_key_exists('button', $widget_list) && 'off' !== $widget_list['button'] || empty($widget_list['button']) ) {
-            wp_enqueue_style('magnific-popup');
-            wp_enqueue_style('uta-button');
-        }
-
-        if ( array_key_exists('woocommerce-product-grid', $widget_list) && 'off' !== $widget_list['woocommerce-product-grid'] || empty($widget_list['woocommerce-product-grid']) ) {
-            wp_enqueue_style('uta-product-grid');
-        }
-
-        if ( array_key_exists('woocommerce-product-list', $widget_list) && 'off' !== $widget_list['woocommerce-product-list'] || empty($widget_list['woocommerce-product-list']) ) {
-            wp_enqueue_style('uta-product-list');
-        }
-
-        if ( array_key_exists('woocommerce-product-search', $widget_list) && 'off' !== $widget_list['woocommerce-product-search'] || empty($widget_list['woocommerce-product-search']) ) {
-            wp_enqueue_style('uta-product-search');
-        }
-
-        if ( array_key_exists('pricing', $widget_list) && 'off' !== $widget_list['pricing'] || empty($widget_list['pricing']) ) {
-            wp_enqueue_style('uta-pricing');
-        }
-
-        if ( array_key_exists('infobox', $widget_list) && 'off' !== $widget_list['infobox'] || empty($widget_list['infobox']) ) {
-            wp_enqueue_style('font-awesome');
-            wp_enqueue_style('uta-infobox');
-        }
-
-        if ( array_key_exists('image-comparison', $widget_list) && 'off' !== $widget_list['image-comparison'] || empty($widget_list['image-comparison']) ) {
-            wp_enqueue_style('twentytwenty');
-        }
-
-        if ( array_key_exists('team', $widget_list) && 'off' !== $widget_list['team'] || empty($widget_list['team']) ) {
-            wp_enqueue_style('uta-team');
-        }
-
-        if ( array_key_exists('testimonial', $widget_list) && 'off' !== $widget_list['testimonial'] || empty($widget_list['testimonial']) ) {
-            wp_enqueue_style('slick-theme');
-            wp_enqueue_style('slick');
-            wp_enqueue_style('uta-testimonial');
-        }
-
-        if ( array_key_exists('section-title', $widget_list) && 'off' !== $widget_list['section-title'] || empty($widget_list['section-title']) ) {
-            wp_enqueue_style('uta-title');
-        }
-
-
-        if ( array_key_exists('video', $widget_list) && 'off' !== $widget_list['video'] || empty($widget_list['video']) ) {
-            wp_enqueue_style('magnific-popup');
-            wp_enqueue_style('uta-video');
-        }
-
-        if ( array_key_exists('company-logo', $widget_list) && 'off' !== $widget_list['company-logo'] || empty($widget_list['company-logo']) ) {
-            wp_enqueue_style('slick-theme');
-            wp_enqueue_style('slick');
-            wp_enqueue_style('uta-company-logo');
-        }
-
-        if ( array_key_exists('counter', $widget_list) && 'off' !== $widget_list['counter'] || empty($widget_list['counter']) ) {
-            wp_enqueue_style('uta-odometer');
-            wp_enqueue_style('uta-counter-up');
-        }
-
-
-
     }
 
-    public function widgets_registered() {
-
-        // We check if the Elementor plugin has been installed / activated.
-        if ( defined('ELEMENTOR_PATH') && class_exists('Elementor\Widget_Base') ) {
-            $widget_list = get_option('unlimited_theme_addons_active_widgets') == ! '' ? get_option('unlimited_theme_addons_active_widgets') : array();
-
-            // Accordion.
-            if ( array_key_exists('accordion', $widget_list) && 'off' !== $widget_list['accordion'] || empty($widget_list['accordion']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/accordion/Uta_Accordion.php');
+    /**
+     * Register every active widget.
+     *
+     * @param \Elementor\Widgets_Manager $widgets_manager Widgets manager.
+     * @return void
+     */
+    public function widgets_registered( $widgets_manager ) {
+        foreach ( Uta_Modules::all() as $id => $module ) {
+            if ( 'widget' !== $module['type'] || ! Uta_Modules::is_active( $id ) ) {
+                continue;
             }
-
-
-            // Blog.
-            if ( array_key_exists('blog', $widget_list) && 'off' !== $widget_list['blog'] || empty($widget_list['blog']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/blog/Uta_Blog.php');
+            foreach ( $module['files'] as $file ) {
+                if ( is_readable( $file ) ) {
+                    include_once $file;
+                }
             }
-
-            // Button.
-            if ( array_key_exists('button', $widget_list) && 'off' !== $widget_list['button'] || empty($widget_list['button']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/button/Uta_Button.php');
-            }
-
-            include_once(UTA_PLUGIN_PATH . 'inc/elementor/Trait/Uta_theme_helper.php');
-
-            // Product grid.
-            if ( array_key_exists('woocommerce-product-grid', $widget_list) && 'off' !== $widget_list['woocommerce-product-grid'] || empty($widget_list['woocommerce-product-grid']) ) {
-
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/product-grid/template/Product_Grid.php');
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/product-grid/Uta_Product_Gird.php');
-            }
-
-            // Product list.
-            if ( array_key_exists('woocommerce-product-list', $widget_list) && 'off' !== $widget_list['woocommerce-product-list'] || empty($widget_list['woocommerce-product-list']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/product-list/template/Uta_Product_List_Display.php');
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/product-list/Uta_Product_List.php');
-            }
-
-            // Search.
-            if ( array_key_exists('woocommerce-product-search', $widget_list) && 'off' !== $widget_list['woocommerce-product-search'] || empty($widget_list['woocommerce-product-search']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/search/Uta_Search.php');
-            }
-
-            // Pricing.
-            if ( array_key_exists('pricing', $widget_list) && 'off' !== $widget_list['pricing'] || empty($widget_list['pricing']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/pricing/Uta_Pricing.php');
-            }
-
-            // Infobox.
-            if ( array_key_exists('infobox', $widget_list) && 'off' !== $widget_list['infobox'] || empty($widget_list['infobox']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/infobox/Uta_Infobox.php');
-            }
-
-            // Image comparison.
-            if ( array_key_exists('image-comparison', $widget_list) && 'off' !== $widget_list['image-comparison'] || empty($widget_list['image-comparison']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php');
-            }
-
-            // Team.
-            if ( array_key_exists('team', $widget_list) && 'off' !== $widget_list['team'] || empty($widget_list['team']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/team/Uta_Team.php');
-            }
-
-            // Testimonial.
-            if ( array_key_exists('testimonial', $widget_list) && 'off' !== $widget_list['testimonial'] || empty($widget_list['testimonial']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/testimonials/Uta_Testimonials.php');
-            }
-
-            // Title
-            if ( array_key_exists('section-title', $widget_list) && 'off' !== $widget_list['section-title'] || empty($widget_list['section-title']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/title/Uta_Title.php');
-            }
-
-            // Video
-            if ( array_key_exists('video', $widget_list) && 'off' !== $widget_list['video'] || empty($widget_list['video']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/video/Uta_Video.php');
-            }
-
-
-            // Client Logo.
-            if ( array_key_exists('company-logo', $widget_list) && 'off' !== $widget_list['company-logo'] || empty($widget_list['company-logo']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/client-logo/Uta_Client_Logo.php');
-            }
-
-            // Counter Up
-            if ( array_key_exists('counter', $widget_list) && 'off' !== $widget_list['counter'] || empty($widget_list['counter']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/counterup/Uta_counterup.php');
-            }
-
-            // Counter Up
-            if ( array_key_exists('blockquote', $widget_list) && 'off' !== $widget_list['blockquote'] || empty($widget_list['blockquote']) ) {
-                include_once(UTA_PLUGIN_PATH . 'inc/elementor/widgets/blockquote/Uta_Blockquote.php');
+            $class = '\\Elementor\\' . $module['class'];
+            if ( class_exists( $class ) ) {
+                $widgets_manager->register( new $class() );
             }
         }
     }

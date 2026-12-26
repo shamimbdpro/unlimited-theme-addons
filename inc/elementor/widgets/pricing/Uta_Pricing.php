@@ -25,12 +25,9 @@ class Uta_Pricing extends Widget_Base
      *
      * @return string
      */
-    // public function get_style_depends()
-    // {
-    //     $styles = ['uta-pricing'];
-
-    //     return $styles;
-    // }
+    public function get_style_depends(): array {
+        return [ 'font-awesome', 'uta-pricing' ];
+    }
 
     /**
      * Widget script.
@@ -886,5 +883,3 @@ class Uta_Pricing extends Widget_Base
         echo '</div>';
     }
 }
-
-Plugin::instance()->widgets_manager->register_widget_type(new Uta_Pricing());

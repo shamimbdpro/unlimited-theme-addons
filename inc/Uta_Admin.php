@@ -1,215 +1,288 @@
 <?php
+/**
+ * Settings screen.
+ *
+ * @package Unlimited_Theme_Addons
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 /**
  * Class Uta_Admin
  */
-class Uta_Admin
-{
+class Uta_Admin {
 
-    private static $instance = null;
+	const PAGE = 'unlimited-theme-addons';
 
-    /**
-     * Make instance of the admin class.
-     */
-    public static function get_instance() {
-        if ( ! self::$instance)
-            self::$instance = new self();
-        return self::$instance;
-    }
+	/**
+	 * Instance.
+	 *
+	 * @var Uta_Admin|null
+	 */
+	private static $instance = null;
 
-    /**
-     * Initialize global hooks.
-     */
-    public function init() {
-        // Create admin menu.
-        add_action('admin_menu', [ $this, 'register_admin_menu_callback' ]);
+	/**
+	 * Make instance of the admin class.
+	 *
+	 * @return Uta_Admin
+	 */
+	public static function get_instance() {
+		if ( ! self::$instance ) {
+			self::$instance = new self();
+		}
+		return self::$instance;
+	}
 
-        // Plugin Action Links.
-        add_filter('plugin_action_links_' . UTA_PLUGIN_BASENAME, array( $this, 'uta_plugin_action_links_callback' ));
+	/**
+	 * Hooks.
+	 *
+	 * @return void
+	 */
+	public function init() {
+		add_action( 'admin_menu', array( $this, 'register_menu' ) );
+		add_filter( 'plugin_action_links_' . UTA_PLUGIN_BASENAME, array( $this, 'action_links' ) );
+		add_action( 'load-toplevel_page_' . self::PAGE, array( $this, 'prepare_page' ) );
+		add_action( 'wp_ajax_uta_toggle_modules', array( $this, 'ajax_toggle' ) );
+		add_action( 'wp_ajax_uta_module_form', array( $this, 'ajax_form' ) );
+		add_action( 'wp_ajax_uta_save_module', array( $this, 'ajax_save' ) );
+	}
 
-        // Register admin assets (localized data attaches to the script handle).
-        add_action('admin_enqueue_scripts', array( $this, 'uta_admin_script_callback' ));
+	/**
+	 * Admin menu.
+	 *
+	 * @return void
+	 */
+	public function register_menu() {
+		add_menu_page(
+			esc_html__( 'Unlimited Theme Addons', 'unlimited-theme-addons' ),
+			esc_html__( 'Theme Addons', 'unlimited-theme-addons' ),
+			'manage_options',
+			self::PAGE,
+			array( $this, 'render' ),
+			'dashicons-screenoptions',
+			58
+		);
+	}
 
-        // Enqueue before admin-header so CSS/JS load in head/footer correctly.
-        add_action('load-toplevel_page_unlimited-theme-addons', array( $this, 'uta_admin_enqueue_page_assets' ));
+	/**
+	 * Load assets on our screen only. Other plugins' notices are hidden here and nowhere else.
+	 *
+	 * @return void
+	 */
+	public function prepare_page() {
+		add_action(
+			'in_admin_header',
+			function () {
+				remove_all_actions( 'admin_notices' );
+				remove_all_actions( 'all_admin_notices' );
+				remove_all_actions( 'user_admin_notices' );
+				do_action( 'uta_admin_notices_setup' );
+			},
+			1000
+		);
 
-        // Handle widget form submission.
-        add_action('wp_ajax_uta_admin_widgets_save', array( $this, 'uta_admin_widgets_save_callback' ));
+		add_action(
+			'admin_enqueue_scripts',
+			function () {
+				wp_enqueue_style( 'uta-admin', UTA_PLUGIN_URL . 'assets/admin/admin.css', array(), UTA_PLUGIN_VERSION );
+				wp_enqueue_script( 'uta-admin', UTA_PLUGIN_URL . 'assets/admin/admin.js', array(), UTA_PLUGIN_VERSION, true );
+				wp_localize_script(
+					'uta-admin',
+					'utaAdmin',
+					array(
+						'ajaxUrl' => admin_url( 'admin-ajax.php' ),
+						'nonce'   => wp_create_nonce( 'uta-admin' ),
+						'i18n'    => array(
+							/* translators: %s: module name. */
+							'on'     => __( '%s is on.', 'unlimited-theme-addons' ),
+							/* translators: %s: module name. */
+							'off'    => __( '%s is off.', 'unlimited-theme-addons' ),
+							/* translators: %d: number of modules. */
+							'bulk'   => __( '%d modules saved.', 'unlimited-theme-addons' ),
+							'saved'  => __( 'Settings saved.', 'unlimited-theme-addons' ),
+							'error'  => __( 'Not saved. Reload the page and try again.', 'unlimited-theme-addons' ),
+							'saving' => __( 'Saving…', 'unlimited-theme-addons' ),
+							'save'   => __( 'Save settings', 'unlimited-theme-addons' ),
+						),
+					)
+				);
+			}
+		);
+	}
 
-        // Handle addons form submission.
-        add_action('wp_ajax_uta_admin_addons_save', array( $this, 'uta_admin_addons_save_callback' ));
-    }
+	/**
+	 * Print the page.
+	 *
+	 * @return void
+	 */
+	public function render() {
+		include UTA_PLUGIN_PATH . 'admin/uta-admin-display.php';
+	}
 
-    /**
-     * @param $html
-     * @param $rating
-     * @param $count
-     * @return string
-     */
-    public function register_admin_menu_callback() {
-        add_menu_page(
-            esc_html__('Unlimited Theme Addons', 'unlimited-theme-addons'),
-            esc_html__('Theme Addons', 'unlimited-theme-addons'),
-            'manage_options',
-            'unlimited-theme-addons',
-            array( $this, 'uta_admin_page_callback' ),
-            'dashicons-insert',
-            25
-        );
+	/**
+	 * Stop unless the request is from an administrator on our screen.
+	 *
+	 * @return void
+	 */
+	private function verify() {
+		check_ajax_referer( 'uta-admin', 'nonce' );
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error( array( 'message' => __( 'You are not allowed to change these settings.', 'unlimited-theme-addons' ) ), 403 );
+		}
+	}
 
-        add_action('admin_head', [ $this, 'uta_remove_admin_action' ]);
-    }
+	/**
+	 * Switch one or more modules.
+	 *
+	 * @return void
+	 */
+	public function ajax_toggle() {
+		$this->verify();
+		// phpcs:disable WordPress.Security.NonceVerification.Missing -- Checked in verify().
+		$ids = isset( $_POST['modules'] ) ? array_map( 'sanitize_key', (array) wp_unslash( $_POST['modules'] ) ) : array();
+		$on  = ! empty( $_POST['on'] );
+		// phpcs:enable
 
+		$saved = Uta_Modules::set_states( array_fill_keys( $ids, $on ) );
+		if ( ! $saved ) {
+			wp_send_json_error( array( 'message' => __( 'This module is not available.', 'unlimited-theme-addons' ) ), 400 );
+		}
+		wp_send_json_success( array( 'saved' => $saved ) );
+	}
 
-    /**
-     * Admin menu page callback.
-     *
-     * @return mixed
-     */
-    /**
-     * Enqueue styles and scripts for the settings screen (runs before admin-header).
-     *
-     * @return void
-     */
-    public function uta_admin_enqueue_page_assets() {
-        wp_enqueue_style('uta-bootstrap');
-        wp_enqueue_style('uta-admin-style');
-        wp_enqueue_script('uta-bootstrap-script');
-        wp_enqueue_script('uta-admin-js');
-    }
+	/**
+	 * Send a module's settings form.
+	 *
+	 * @return void
+	 */
+	public function ajax_form() {
+		$this->verify();
+		$id     = isset( $_POST['module'] ) ? sanitize_key( wp_unslash( $_POST['module'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Missing
+		$module = Uta_Modules::get( $id );
+		if ( ! $module || ! $module['available'] || ! $module['settings'] ) {
+			wp_send_json_error( array( 'message' => __( 'This module has no settings.', 'unlimited-theme-addons' ) ), 400 );
+		}
 
-    /**
-     * Render settings page markup.
-     *
-     * @return void
-     */
-    public function uta_admin_page_callback() {
-        include_once UTA_PLUGIN_PATH . 'admin/uta-admin-display.php';
-    }
+		ob_start();
+		$values = Uta_Modules::settings( $id );
+		foreach ( $module['settings'] as $key => $field ) {
+			$this->render_field( $key, $field, $values[ $key ] );
+		}
+		wp_send_json_success(
+			array(
+				'title' => $module['title'],
+				'html'  => ob_get_clean(),
+			)
+		);
+	}
 
-    /**
-     * Remove admin notices in admin page.
-     *
-     * @return array|mixed.
-     */
-    public function uta_remove_admin_action() {
-        remove_all_actions('user_admin_notices');
-        remove_all_actions('admin_notices');
-    }
+	/**
+	 * Save a module's settings.
+	 *
+	 * @return void
+	 */
+	public function ajax_save() {
+		$this->verify();
+		// phpcs:disable WordPress.Security.NonceVerification.Missing, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Nonce checked in verify(); each value is cleaned by its field type in Uta_Modules.
+		$id     = isset( $_POST['module'] ) ? sanitize_key( wp_unslash( $_POST['module'] ) ) : '';
+		$fields = isset( $_POST['fields'] ) ? (array) wp_unslash( $_POST['fields'] ) : array();
+		// phpcs:enable
+		if ( ! Uta_Modules::save_settings( $id, $fields ) ) {
+			wp_send_json_error( array( 'message' => __( 'This module has no settings.', 'unlimited-theme-addons' ) ), 400 );
+		}
+		wp_send_json_success();
+	}
 
-    /**
-     * load admin style and script.
-     *
-     * @return string.
-     */
-    public function uta_admin_script_callback() {
+	/**
+	 * Print one settings field.
+	 *
+	 * @param string $key   Field key.
+	 * @param array  $field Field definition.
+	 * @param mixed  $value Current value.
+	 * @return void
+	 */
+	private function render_field( $key, $field, $value ) {
+		$id       = 'uta-field-' . $key;
+		$name     = 'fields[' . $key . ']';
+		$help     = isset( $field['help'] ) ? $field['help'] : '';
+		$describe = $help ? ' aria-describedby="' . esc_attr( $id ) . '-help"' : '';
+		$locked   = 'code' === $field['type'] && ! current_user_can( 'unfiltered_html' );
 
-        // Load bootstrap library CSS.
-        wp_register_style('uta-bootstrap', UTA_PLUGIN_URL . '/assets/admin/css/bootstrap.min.css', array(), UTA_PLUGIN_VERSION);
+		echo '<div class="uta-field uta-field--' . esc_attr( $field['type'] ) . '">';
+		if ( 'checkbox' === $field['type'] ) {
+			printf(
+				'<label><input type="checkbox" id="%s" name="%s" value="1" %s%s> %s</label>',
+				esc_attr( $id ),
+				esc_attr( $name ),
+				checked( ! empty( $value ), true, false ),
+				$describe, // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped above.
+				esc_html( $field['label'] )
+			);
+		} else {
+			printf( '<label for="%s">%s</label>', esc_attr( $id ), esc_html( $field['label'] ) );
+			switch ( $field['type'] ) {
+				case 'select':
+					printf( '<select id="%s" name="%s"%s>', esc_attr( $id ), esc_attr( $name ), $describe ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+					foreach ( Uta_Modules::choices( $field ) as $choice => $label ) {
+						printf( '<option value="%s" %s>%s</option>', esc_attr( $choice ), selected( (string) $value, (string) $choice, false ), esc_html( $label ) );
+					}
+					echo '</select>';
+					break;
+				case 'textarea':
+				case 'code':
+					printf(
+						'<textarea id="%s" name="%s" rows="5"%s%s>%s</textarea>',
+						esc_attr( $id ),
+						esc_attr( $name ),
+						$describe, // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+						$locked ? ' readonly' : ( 'code' === $field['type'] ? ' spellcheck="false"' : '' ),
+						esc_textarea( $value )
+					);
+					break;
+				default:
+					$types = array(
+						'number' => 'number',
+						'color'  => 'color',
+						'url'    => 'url',
+					);
+					printf(
+						'<input type="%s" id="%s" name="%s" value="%s" placeholder="%s"%s%s%s%s>',
+						esc_attr( isset( $types[ $field['type'] ] ) ? $types[ $field['type'] ] : 'text' ),
+						esc_attr( $id ),
+						esc_attr( $name ),
+						esc_attr( $value ),
+						esc_attr( isset( $field['placeholder'] ) ? $field['placeholder'] : '' ),
+						isset( $field['min'] ) ? ' min="' . esc_attr( $field['min'] ) . '"' : '',
+						isset( $field['max'] ) ? ' max="' . esc_attr( $field['max'] ) . '"' : '',
+						isset( $field['step'] ) ? ' step="' . esc_attr( $field['step'] ) . '"' : '',
+						$describe // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+					);
+			}
+		}
+		if ( $locked ) {
+			echo '<p class="uta-field__help">' . esc_html__( 'Your account is not allowed to edit raw code on this site.', 'unlimited-theme-addons' ) . '</p>';
+		}
+		if ( $help ) {
+			printf( '<p class="uta-field__help" id="%s-help">%s</p>', esc_attr( $id ), esc_html( $help ) );
+		}
+		echo '</div>';
+	}
 
-        // Load admin CSS
-        wp_register_style('uta-admin-style', UTA_PLUGIN_URL . '/assets/frontend/css/admin-style.min.css', array(), UTA_PLUGIN_VERSION);
-
-        // Load bootstrap JS.
-        wp_register_script('uta-bootstrap-script', UTA_PLUGIN_URL . '/assets/admin/js/bootstrap.bundle.min.js', array( 'jquery' ), UTA_PLUGIN_VERSION, true);
-
-        // Load admin JS.
-        wp_register_script('uta-admin-js', UTA_PLUGIN_URL . '/assets/frontend/js/admin-script.js', array( 'jquery' ), UTA_PLUGIN_VERSION, true);
-
-        // Ajax admin localization.
-        $uta_admin_nonce = wp_create_nonce('uta-admin-js');
-        wp_localize_script(
-            'uta-admin-js',
-            'uta_admin_ajax_object',
-            array(
-                'uta_admin_ajax_url' => admin_url('admin-ajax.php'),
-                'nonce'              => $uta_admin_nonce,
-                'i18n'               => array(
-                    'saveSuccess' => esc_html__('Settings saved successfully.', 'unlimited-theme-addons'),
-                    'saveError'   => esc_html__('Could not save settings. Please try again.', 'unlimited-theme-addons'),
-                ),
-            )
-        );
-    }
-
-    /**
-     * Handle admin ajax submission.
-     *
-     * @return array
-     */
-    function uta_admin_widgets_save_callback() {
-
-        $widget_lists = isset($_POST['widget_lists']) ? sanitize_text_field(wp_unslash($_POST['widget_lists'])) : array();
-        if ( $widget_lists ) {
-
-            // Check valid request form user.
-            check_ajax_referer('uta-admin-js');
-
-            parse_str($widget_lists, $get_widget_lists);
-
-            foreach ( $get_widget_lists as $key => $value ) {
-                $data[ $key ] = $value;
-            }
-            update_option('unlimited_theme_addons_active_widgets', $data);
-
-            $response['message'] = 'success';
-            wp_send_json_success($response);
-        }
-
-        wp_die();
-    }
-
-
-
-    /**
-     * Hanle ajax form submission for adodns setitngs.
-     *
-     * @return array
-     */
-    function uta_admin_addons_save_callback() {
-
-        $addon_lists = isset($_POST['addon_lists']) ? sanitize_text_field(wp_unslash($_POST['addon_lists'])) : array();
-        if ( $addon_lists ) {
-
-            // Check valid request form user.
-            check_ajax_referer('uta-admin-js');
-
-            parse_str($addon_lists, $get_addon_lists);
-
-            foreach ( $get_addon_lists as $key => $value ) {
-                $data[ $key ] = $value;
-            }
-            update_option('unlimited_theme_addons_active_addons', $data);
-
-            $response['message'] = 'success';
-            wp_send_json_success($response);
-        }
-
-        wp_die();
-    }
-
-    /**
-     * Add plugin action links.
-     *
-     * @param $links
-     * @return array
-     */
-    public function uta_plugin_action_links_callback($links)
-    {
-        $actionLink = '<a href="' . esc_url( admin_url( 'admin.php?page=unlimited-theme-addons' ) ) . '">' . esc_html__( 'Settings', 'unlimited-theme-addons' ) . '</a>';
-        array_unshift( $links, $actionLink );
-
-        $links[] = '<a href="' . esc_url( Uta_helpers::get_live_demo_url( 'plugins_screen_live_demo' ) ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Live Demo', 'unlimited-theme-addons' ) . '</a>';
-
-        if ( ! Uta_helpers::is_uta_pro_installed() ) {
-            $links[] = '<a href="' . esc_url( Uta_helpers::get_pro_product_url( 'plugins_screen_upgrade' ) ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Upgrade to Pro', 'unlimited-theme-addons' ) . '</a>';
-        }
-
-        return $links;
-    }
-
-
+	/**
+	 * Links on the Plugins screen.
+	 *
+	 * @param string[] $links Links.
+	 * @return string[]
+	 */
+	public function action_links( $links ) {
+		array_unshift( $links, '<a href="' . esc_url( admin_url( 'admin.php?page=' . self::PAGE ) ) . '">' . esc_html__( 'Settings', 'unlimited-theme-addons' ) . '</a>' );
+		if ( ! Uta_helpers::is_uta_pro_installed() ) {
+			$links[] = '<a href="' . esc_url( Uta_helpers::get_pro_product_url( 'plugins_screen_upgrade' ) ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Upgrade to Pro', 'unlimited-theme-addons' ) . '</a>';
+		}
+		return $links;
+	}
 }
-
 
 Uta_Admin::get_instance()->init();

@@ -26,12 +26,9 @@ class Uta_Search extends Widget_Base
      * 
      * @return string
      */
-    // public function get_style_depends()
-    // {
-    //     $styles = ['uta-product-search'];
-
-    //     return $styles;
-    // }
+    public function get_style_depends(): array {
+        return [ 'uta-product-search' ];
+    }
 
     /**
      * Widget script.
@@ -226,5 +223,3 @@ class Uta_Search extends Widget_Base
 <?php
     }
 }
-
-Plugin::instance()->widgets_manager->register_widget_type(new Uta_Search());

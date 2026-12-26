@@ -1,5 +1,9 @@
 <?php
 
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
+
 use Elementor\Plugin;
 
 /**
@@ -73,7 +77,7 @@ class Uta_Template_Shortcode
             'exclude_from_search'   => true,
             'capability_type'       => 'post',
             'hierarchical'          => false,
-            'menu-icon'             => 'dashicon-move',
+            'menu_icon'             => 'dashicons-layout',
         );
 
         register_post_type('uta_template', $args);
@@ -170,39 +174,35 @@ class Uta_Template_Shortcode
      */
     public function uta_template_render_shortcode( $atts ) {
 
-        // Enable support for WPML & Polylang
-        $language_support = apply_filters('uta_multilingual_support', false);
+        static $rendering = array();
 
+        $post_id = isset( $atts['id'] ) ? absint( $atts['id'] ) : 0;
 
-        if ( ! isset($atts['id']) || empty($atts['id']) ) {
+        // Enable support for WPML & Polylang.
+        if ( $post_id && apply_filters( 'uta_multilingual_support', false ) ) {
+            $post_id = (int) apply_filters( 'wpml_object_id', $post_id, get_post_type( $post_id ), true );
+        }
+
+        $post = $post_id ? get_post( $post_id ) : null;
+
+        // Drafts, private and password protected content must not leak through the shortcode.
+        // A template that contains itself would never finish.
+        if ( ! $post || 'publish' !== $post->post_status || '' !== $post->post_password || isset( $rendering[ $post_id ] ) ) {
             return '';
         }
 
-        $post_id = $atts['id'];
+        $rendering[ $post_id ] = true;
 
-
-        if ( $language_support ) {
-            $post_id = apply_filters('wpml_object_id', $post_id, 'uta_multilingual_support');
+        $document = class_exists( 'Elementor\Plugin' ) ? Plugin::$instance->documents->get( $post_id ) : null;
+        if ( $document && $document->is_built_with_elementor() ) {
+            $response = Plugin::$instance->frontend->get_builder_content_for_display( $post_id );
+        } else {
+            $response = apply_filters( 'the_content', $post->post_content );
         }
 
-        $response = null;
-
-        if ( class_exists('Elementor\Plugin') && Plugin::$instance->documents->get($post_id)->is_built_with_elementor() ) {
-
-            $response = Plugin::instance()->frontend->get_builder_content_for_display($post_id);
-
-        } else {
-
-            $post = get_post($post_id); // specific post
-            $the_content = apply_filters('the_content', $post->post_content);
-
-            if ( ! empty($the_content) ) {
-                $response = $the_content;
-            }
-}
+        unset( $rendering[ $post_id ] );
 
         return $response;
-
     }
 
 

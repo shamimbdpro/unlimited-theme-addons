@@ -2,14 +2,14 @@
 Contributors: codepopular, shamimtpi, rajubdpro
 Donate link: https://ko-fi.com/codepopular
 Tags: elementor, elementor addon, elementor widget, woocommerce elementor, addons
-Requires at least: 4.0
-Tested up to: 6.7
-Stable tag: 1.2.3
-Requires PHP: 5.6
+Requires at least: 6.0
+Tested up to: 7.2
+Stable tag: 1.3.0
+Requires PHP: 7.4
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Short Description: Add essential Elementor addons to boost your website functionality with product grids, lists, and WooCommerce features.
+Elementor widgets, WooCommerce tools and site features in one plugin. Switch on only what you need; nothing else loads.
 
 == Description ==
 Enhance your [Elementor](https://wordpress.org/plugins/elementor/) page builder widgets and take your website functionality to the next level. It is a very essential addon for elementor. if you are Looking to add extra functionality to the Elementor page builder then this plugin will be more effective for you. Explore the most invaluable third party add-ons for Elementor. Using unlimited theme addons you can quickly enhance your website performance. You can easily make a woocommerce product grid and product list using this plugin. We are trying to boost your business to the next level with this plugin. You can get Elementor Pro features in free while using the plugin. Elementor template shortcode and custom Template kit is available in free.
@@ -19,7 +19,20 @@ Enhance your [Elementor](https://wordpress.org/plugins/elementor/) page builder 
 
 Feel free to [email us](https://codepopular.com/contact/) if you need to develop any custom widget for elementor. We are reliable and hgihly skilled on Elementor addons development.
 
-### [Elementor](https://wordpress.org/plugins/elementor/) page builder is required for below features.
+= Switch on only what you need =
+
+Every widget and addon has its own switch. Modules that are off load nothing, and widget styles load only on pages that use them.
+
+* **WooCommerce:** hide prices, catalog mode, direct checkout, hide related products, empty star ratings
+* **Marketing:** WhatsApp chat button
+* **Content:** template shortcodes, duplicate posts and pages, classic editor, disable comments
+* **Site tools:** maintenance mode, header and footer code, scroll to top, hide admin bar, WordPress clean up
+
+The Elementor widgets below need [Elementor](https://wordpress.org/plugins/elementor/). The other modules work without it.
+
+= Pro =
+
+[Unlimited Theme Addons Pro](https://codepopular.com/product/unlimited-theme-addons/) is a separate plugin. It adds a checkout order bump, free shipping bar, sticky add to cart, quick view, recent sales popup, order country map and countdown widget.
 
 == Installation ==
 Here are a few steps to describe how to install the plugin and get it working.
@@ -112,6 +125,22 @@ https://wordpress.org/support/plugin/unlimited-theme-addons
 
 
 == Changelog ==
+
+= 1.3.0 =
+* New settings screen with search, categories and a switch for every module.
+* New modules: WhatsApp chat, duplicate posts and pages, maintenance mode, header and footer code, scroll to top, disable comments, catalog mode and WordPress clean up.
+* Widget styles and scripts now load only on pages that use the widget.
+* Security: the template shortcode no longer shows draft, private or password protected content.
+* Security: only administrators can change module settings.
+* Fixed: Product Search widget did not load on most servers.
+* Fixed: links inside an open accordion item did not work.
+* Fixed: the video popup of the Button widget did not open on some pages.
+* Fixed: notices of other plugins were hidden on every admin screen.
+* Needs WordPress 6.0 and PHP 7.4 or newer.
+
+= 1.2.4 =
+* Tested with the latest WordPress version
+* Improved compatibility with the latest WordPress release
 
 
 = 1.2.3 =

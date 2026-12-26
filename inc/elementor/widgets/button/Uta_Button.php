@@ -25,12 +25,9 @@ class Uta_Button extends Widget_Base
    *
    * @return string
    */
-  // public function get_style_depends()
-  // {
-  //   $styles = ['uta-button'];
-
-  //   return $styles;
-  // }
+    public function get_style_depends(): array {
+        return [ 'font-awesome', 'magnific-popup', 'uta-button' ];
+    }
 
   /**
    * Widget script.
@@ -39,7 +36,7 @@ class Uta_Button extends Widget_Base
    */
   public function get_script_depends(): array
   {
-      return [];
+      return [ 'uta-magnific-popup', 'uta-main' ];
   }
 
 
@@ -1337,5 +1334,3 @@ class Uta_Button extends Widget_Base
    }
 
 }
-
-Plugin::instance()->widgets_manager->register_widget_type( new Uta_Button() );
