@@ -255,7 +255,7 @@ msgid "Post List"
 msgstr ""
 
 #: inc/codepopular-promotion.php:12
-msgid "CodePopular Latest News from Blog"
+msgid "Latest from CodePopular"
 msgstr ""
 
 #: inc/codepopular-promotion.php:53
