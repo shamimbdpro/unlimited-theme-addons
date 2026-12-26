@@ -1,0 +1,92 @@
+# Deploy Unlimited Theme Addons to WordPress.org when the release branch is updated.
+#
+# Required secrets (Settings → Environments → wordpress-org):
+#   SVN_USERNAME — wordpress.org username, case sensitive
+#   SVN_PASSWORD — SVN password of that user (wordpress.org profile → Account & Security)
+#
+# Flow: merge or push to `release` → this workflow runs → trunk + tags/{version} + assets on SVN.
+# The version must be the same in the plugin header, UTA_PLUGIN_VERSION, "Stable tag:" and the changelog.
+
+name: Deploy to WordPress.org
+
+on:
+  push:
+    branches:
+      - release
+  workflow_dispatch:
+
+concurrency:
+  group: wordpress-org-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy to plugins.svn.wordpress.org
+    # A manual run from another branch must not publish that branch.
+    if: github.ref == 'refs/heads/release'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    environment: wordpress-org
+
+    steps:
+      - name: Verify WordPress.org SVN secrets
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+        run: |
+          for name in SVN_USERNAME SVN_PASSWORD; do
+            if [ -z "${!name}" ]; then
+              echo "::error::$name is empty. Add it under Settings → Environments → wordpress-org."
+              exit 1
+            fi
+          done
+          echo "SVN credentials are present."
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: PHP syntax check
+        run: |
+          find . -name '*.php' -not -path './.git/*' -print0 | xargs -0 -n1 -P4 php -l > /dev/null
+          echo "All PHP files passed."
+
+      - name: Validate version before deploy
+        id: plugin-version
+        run: |
+          MAIN=unlimited-theme-addons.php
+          VERSION=$(grep -m1 -E '^[ *]*Version:' "$MAIN" | sed 's/.*Version:[[:space:]]*//' | tr -d ' \r')
+          CONSTANT=$(sed -nE "s/.*define\( *'UTA_PLUGIN_VERSION', *'([^']+)'.*/\1/p" "$MAIN" | head -1)
+          STABLE=$(grep -m1 '^Stable tag:' readme.txt | awk '{print $3}' | tr -d '\r')
+          if ! [[ "$VERSION" =~ ^[0-9]+(\.[0-9]+)+$ ]]; then
+            echo "::error::Could not read a valid Version from $MAIN (found '$VERSION')"
+            exit 1
+          fi
+          if [ "$VERSION" != "$CONSTANT" ] || [ "$VERSION" != "$STABLE" ]; then
+            echo "::error::Versions differ: header $VERSION, UTA_PLUGIN_VERSION $CONSTANT, Stable tag $STABLE"
+            exit 1
+          fi
+          if ! grep -qF "= $VERSION =" readme.txt; then
+            echo "::error::readme.txt has no changelog entry for $VERSION"
+            exit 1
+          fi
+          STATUS=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "https://plugins.svn.wordpress.org/unlimited-theme-addons/tags/$VERSION/")
+          if [ "$STATUS" = 200 ]; then
+            echo "::error::Version $VERSION is already on WordPress.org. Use a new version number."
+            exit 1
+          fi
+          if [ "$STATUS" != 404 ]; then
+            echo "::error::Could not check WordPress.org for $VERSION (HTTP $STATUS). Run the workflow again."
+            exit 1
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "Ready to deploy version $VERSION"
+
+      - name: WordPress Plugin Deploy
+        uses: 10up/action-wordpress-plugin-deploy@stable
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: unlimited-theme-addons
+          VERSION: ${{ steps.plugin-version.outputs.version }}
