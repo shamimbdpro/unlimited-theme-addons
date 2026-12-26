@@ -1384,7 +1384,7 @@ msgid "Monthly"
 msgstr ""
 
 #: inc/elementor/widgets/pricing/Uta_Pricing.php:123
-msgid "Yealry"
+msgid "Yearly"
 msgstr ""
 
 #: inc/elementor/widgets/pricing/Uta_Pricing.php:124

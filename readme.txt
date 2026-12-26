@@ -12,106 +12,98 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Elementor widgets, WooCommerce tools and site features in one plugin. Switch on only what you need; nothing else loads.
 
 == Description ==
-Enhance your [Elementor](https://wordpress.org/plugins/elementor/) page builder widgets and take your website functionality to the next level. It is a very essential addon for elementor. if you are Looking to add extra functionality to the Elementor page builder then this plugin will be more effective for you. Explore the most invaluable third party add-ons for Elementor. Using unlimited theme addons you can quickly enhance your website performance. You can easily make a woocommerce product grid and product list using this plugin. We are trying to boost your business to the next level with this plugin. You can get Elementor Pro features in free while using the plugin. Elementor template shortcode and custom Template kit is available in free.
 
+Unlimited Theme Addons gives you 16 free widgets for [Elementor](https://wordpress.org/plugins/elementor/) and 15 free tools for WooCommerce and WordPress. Every one has its own switch. Modules that are off load nothing, and widget styles load only on pages that use the widget.
 
-### [View Demo](https://unlimited-theme-addons.com/) | [Free Support](https://wordpress.org/support/plugin/unlimited-theme-addons/) | [Add a Review](https://wordpress.org/support/plugin/unlimited-theme-addons/reviews/#new-post)
+[View demo](https://unlimited-theme-addons.com/) | [Support forum](https://wordpress.org/support/plugin/unlimited-theme-addons/) | [Contact us](https://codepopular.com/contact/)
 
-Feel free to [email us](https://codepopular.com/contact/) if you need to develop any custom widget for elementor. We are reliable and hgihly skilled on Elementor addons development.
+= Elementor widgets =
 
-= Switch on only what you need =
+These need Elementor. The three product widgets also need WooCommerce.
 
-Every widget and addon has its own switch. Modules that are off load nothing, and widget styles load only on pages that use them.
+* **[Section Title](https://unlimited-theme-addons.com/elementor-title/):** headings with a subtitle and separator styles
+* **[Button](https://unlimited-theme-addons.com/elementor-button/):** single or double buttons, with hover styles and video popup
+* **[Infobox](https://unlimited-theme-addons.com/elementor-infobox/):** icon, title and text boxes for services and features
+* **[Pricing Table](https://unlimited-theme-addons.com/elementor-pricing/):** pricing plans with features and a call to action
+* **[Team Member](https://unlimited-theme-addons.com/elementor-team/):** team cards with photo, role and social links
+* **[Testimonial Slider](https://unlimited-theme-addons.com/elementor-testimonial/):** customer reviews with ratings in a slider
+* **[Blockquote](https://unlimited-theme-addons.com/blockquote/):** styled quotes with an author
+* **[Accordion](https://unlimited-theme-addons.com/elementor-accordion/):** collapsible content for FAQs and long pages
+* **Counter Up:** numbers that count up as they scroll into view
+* **[Company Logos](https://unlimited-theme-addons.com/elementor-company-logo-slider/):** client or partner logos in a slider
+* **[Image Comparison](https://unlimited-theme-addons.com/elementor-before-after-comparison/):** before and after images with a drag handle
+* **[Video Popup](https://unlimited-theme-addons.com/elementor-video/):** a play button that opens a video in a popup
+* **[Blog Posts](https://unlimited-theme-addons.com/elementor-blog-grid/):** your latest posts in a grid
+* **[Product Grid](https://unlimited-theme-addons.com/woocommerce-product-grid/):** WooCommerce products in a grid
+* **[Product List](https://unlimited-theme-addons.com/woocommerce-product-list/):** WooCommerce products in a compact list
+* **[Product Search](https://unlimited-theme-addons.com/woocommerce-product-search/):** a search box for WooCommerce products
 
-* **WooCommerce:** hide prices, catalog mode, direct checkout, hide related products, empty star ratings
-* **Marketing:** WhatsApp chat button
-* **Content:** template shortcodes, duplicate posts and pages, classic editor, disable comments
-* **Site tools:** maintenance mode, header and footer code, scroll to top, hide admin bar, WordPress clean up
+= WooCommerce tools =
 
-The Elementor widgets below need [Elementor](https://wordpress.org/plugins/elementor/). The other modules work without it.
+These work without Elementor.
+
+* **Hide Prices:** for everyone, or only for visitors who are not logged in
+* **Catalog Mode:** show products without letting anyone buy them
+* **Direct Checkout:** send customers to checkout as soon as they add a product
+* **Hide Related Products:** remove the related products section from product pages
+* **Show Empty Star Ratings:** show empty stars on products that have no reviews yet
+
+= Marketing, content and site tools =
+
+These work without Elementor and without WooCommerce.
+
+* **WhatsApp Chat Button:** a floating button that opens a WhatsApp chat with you
+* **Template Kit:** build a template once and show it anywhere with a shortcode
+* **Duplicate Posts & Pages:** copy a post, page or Elementor design as a draft in one click
+* **Classic Editor:** edit posts, pages and products in the classic editor
+* **Disable Comments:** close comments and hide them everywhere; product reviews keep working
+* **Hide Admin Bar:** hide the WordPress bar on the front of the site
+* **Maintenance Mode:** show visitors a "be right back" page while you work
+* **Header & Footer Code:** add Analytics, pixels or CSS without editing the theme
+* **Scroll to Top:** a small button that takes visitors back to the top
+* **Clean Up WordPress:** remove emoji scripts, embeds and other extras most sites never use
 
 = Pro =
 
-[Unlimited Theme Addons Pro](https://codepopular.com/product/unlimited-theme-addons/) is a separate plugin. It adds a checkout order bump, free shipping bar, sticky add to cart, quick view, recent sales popup, order country map and countdown widget.
+[Unlimited Theme Addons Pro](https://codepopular.com/product/unlimited-theme-addons/) is a separate, paid plugin. It adds a checkout order bump, free shipping bar, sticky add to cart, quick view, recent sales popup, order country map and countdown widget. In the settings screen these are marked "Pro".
 
 == Installation ==
-Here are a few steps to describe how to install the plugin and get it working.
-e.g.
-1. Download and unzip the plugin
-2. Upload the entire "unlimited-theme-addons" directory to the `/wp-content/plugins/` directory
-3. Activate the plugin through the 'Plugins' menu in WordPress
-4. Go to "Theme Addons" menu and configure your settings
-5. On the other way you can Activate the plugin through the ‘Plugins Menu’ screen in WordPress
 
-== Features==
-- [**WooCommerce Product Grid**](https://unlimited-theme-addons.com/woocommerce-product-grid/) - Showcase your WooCommerce product as grid style. make different types of product grid with elementor plugin for your website. The elementor product will be mobile responsive. It will be helpful for your customer to get a quick add to cart for your store product. The unlimited theme addons come with multiple options to manage the product grid into your wordpress website.
-
-- [**WooCommerce Product List**](https://unlimited-theme-addons.com/woocommerce-product-list/) - Showcase Woocommerce Product as list style with different styles. Our plugin provides the opportunity to make a product list with elementor for your woocommerce store. You aren't required to have programming knowledge to make a product list for your WordPress website.
-
-- [**WooCommerce Product Search**](https://unlimited-theme-addons.com/woocommerce-product-search/) - Make Woocommerce product search with category in elementor addons. If you are looking to search your woocommerce product with elementor addons plugin then we can help you with that to make it easy. Our plugin has a widget to set product search options. you can set the elementor search addons with product category. it will help to find out the products for your customer.
-
-- [**Accordion**](https://unlimited-theme-addons.com/elementor-accordion/) - Create beautiful accordion/FAQ using elementor. You can set your accordion icon according to your need. The plugin accordion compatible for maximum browser. Easy to use and mobile responsive.
-
-- [**Title**](https://unlimited-theme-addons.com/elementor-title/) - Make section title, block title, premium section title. No skill required to do this thing. just make different types of product title with unlimited theme addons plugins.
-
-- [**Video**](https://unlimited-theme-addons.com/elementor-video/) - Make popup videos with elementor in different types of layouts.
-
-- [**Button**](https://unlimited-theme-addons.com/elementor-button/) - You can make quick buttons with responsive style. You can also make a video popup by set the URL to button.
-
-- [**Testimonial**](https://unlimited-theme-addons.com/elementor-testimonial) - Easily able to make elementor testimonials with unlimited theme addons.
-
-- [**Team**](https://unlimited-theme-addons.com/elementor-team) - Make your team member style with elementor. You can make almost 10+ different types of design. Choose your team style according to your needs. There has largest option to customize the team's components.
-
-- [**Pricing**](https://unlimited-theme-addons.com/elementor-pricing) - Make a beautify pricing table with theme addons plugin. It is super easy to make a pricing table for your website . just make a modern, creative, outstanding pricing table with elementor.
-
-- [**Infobox**](https://unlimited-theme-addons.com/elementor-infobox) - Make elementor infobox with 10+ style. Create infobox design with beautiful icon creative layout. just build up a modern infobox design for your WordPress site.
-
-- [**Blog**](https://unlimited-theme-addons.com/elementor-blog-grid) - Build elementor blog grid style with outstanding design. Get the blog according to your need with a huge customization option.
-
-- [**Before After Image Comparison**](https://unlimited-theme-addons.com/elementor-before-after-comparison) - Design elementor before after comparison slider with fancy style. Make the image comparison slider horizontal and vertical.
-
-- [**Company Logo Slider**](https://unlimited-theme-addons.com/elementor-company-logo-slider) - Show elementor company logo slider with a huge number of styles. This is the important elementor addons widget for our plugin cause we have set a huge number of styles for free for our customer.
-
-- [**Blockquote**](https://unlimited-theme-addons.com/blockquote/) - Show responsive blockquote.
-
-
-### Free Extension.
-- **Elementor Template Shortcode** - Elementor Paid version feature is now free into our plugin. You can't get shortcode features without purchasing pro version of ELementor. So without purchasing Pro version of ELementor you can get shortcode features by enabling shortcode addons. To enable the extension from *Dashboard > Theme Addons > Addons*.
-- **Template Kit** - You can make your template reusable in every page by adding shortcode. To enable the extension from *Dashboard > Theme Addons > Addons*.
-- **Hide Admin Bar** - Unlimited Theme Addons allow you to hide admin bar for frontend. To hide admin bar first have to enable the extension from *Dashboard > Theme Addons > Addons*.
-- **Hide WooCommerce Price** - If you are using WooCommerce and want to hide price then this plugin for you. To hide price for WooCommerce first have to enable the extension from *Dashboard > Theme Addons > Addons*.
-- **WooCommerce Direct Checkout** - You can skip cart page and and redirect to checkout page after added to cart. To enable direct checkout you have to enable the extension from *Dashboard > Theme Addons > Addons*.
-- **WooCommerce Hide Related Products** - You can disable or remove woocommerce related product from your website by enabling this addons. To hide the WooCommerce related product you have to enable the extension from *Dashboard > Theme Addons > Addons*.
-- **Disable Gutenberg** - Enable classic editor and disable gutenberg from your dashboard. To enable the extension navigate to *Dashboard > Theme Addons > Addons*.
-
-
-### **Why this plugin is SEO friendly**
-Unlimited Theme Addons is an SEO friendly plugin. We don't reload extra resources while using Elementor Widget. You can simply enable/disable widgets from *Dashboard > Theme Addons*. CSS and JS will be loaded depending on what Widget are you using on your Website.
-
-### **About the Author**
-
-Unlimited Theme Addon is the newest creation to the product line up of [CodePopular](https://codepopular.com/), it has already managed to win the hearts of its users with a staggering 5-star rating. The plugin is coded in a structured way so you don't require any major coding know-how and is completely cross-browser compatible with mobile responsive features. You can get the largest number of addon styles for free here.
-
-
+1. In your dashboard, go to Plugins > Add New Plugin and search for "Unlimited Theme Addons".
+2. Install and activate the plugin.
+3. Open **Theme Addons** in the dashboard menu and switch on the modules you want.
+4. Some modules have a **Settings** link next to their switch. For example, the WhatsApp button needs your number there.
+5. Widgets that are on appear in the Elementor editor.
 
 == Frequently Asked Questions ==
 
-= Do WordPress Plugins Affect Site Speed? =
+= Do I need Elementor? =
 
-No, We have provided minified css to optimize your website.
+Only for the Elementor widgets. The WooCommerce, marketing, content and site tools work without it.
 
-= How to remove Related Product in WooCommerce? =
-Its easy. Just click on theme addons on admin top bar > Navigate to addons > Enable the addons.
+= Do I need WooCommerce? =
 
-= How to hide admin bar in frontend? =
-To hide the admin bar just click on Theme Addons > Addons > Then enable the addons.
+Only for the WooCommerce tools and the Product Grid, Product List and Product Search widgets.
 
-= How to hide price in WooCommmerce? =
-To hide the WooCommerce price just click on Theme Addons > Then click on Addons > Then enable the addons from there.
+= Will it slow my site down? =
 
-= How can I discuss the plugin issues? =
-You're more than welcome! we are ready to solve your issue. you can ask the query here.
-https://wordpress.org/support/plugin/unlimited-theme-addons
+Modules that are off load nothing. The styles and scripts of a widget load only on pages that use it.
+
+= Why can't I find a widget in Elementor? =
+
+Open Theme Addons in your dashboard and check that the widget is switched on. Then reload the Elementor editor.
+
+= How do I show a template with a shortcode? =
+
+Switch on Template Kit, then create a template under **Template Kit** in the dashboard menu. Copy its shortcode from the list, for example `[uta-template id="123"]`, and paste it where you want the template. Only published templates are shown.
+
+= How do I hide prices only for visitors who are not logged in? =
+
+Switch on Hide Prices, open its Settings and choose who should not see the prices. You can also set a text to show in place of the price.
+
+= Where can I get help? =
+
+Ask in the [support forum](https://wordpress.org/support/plugin/unlimited-theme-addons/).
 
 == External services ==
 
@@ -126,15 +118,17 @@ To find the IP address of your server, it asks icanhazip.com, a service of Cloud
 **GitHub** hosts the news for the "Latest from CodePopular" box on the dashboard. When an administrator opens the dashboard, the plugin loads the news file from raw.githubusercontent.com, normally at most once every two hours. GitHub sees the IP address of your server and, as with every WordPress request, your WordPress version and site address. GitHub: [terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), [privacy policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 == Screenshots ==
-1. Plugin Dasbhoard.
-2. Elementor Template Shortcode.
-3. Template Kit Shortcode.
-4. Testimonial.
-5. Before after compare.
-6. Team Member.
-7. Product List.
-8. Product Grid.
 
+1. Every widget and tool has its own switch.
+2. Settings of a module, here the WhatsApp chat button.
+3. Product Grid widget.
+4. Product List widget.
+5. Testimonial Slider widget.
+6. Image Comparison widget.
+7. Team Member widget.
+8. Pricing Table widget.
+9. Infobox and Counter Up widgets.
+10. Accordion widget.
 
 == Changelog ==
 
@@ -148,6 +142,8 @@ To find the IP address of your server, it asks icanhazip.com, a service of Cloud
 * Fixed: links inside an open accordion item did not work.
 * Fixed: the video popup of the Button widget did not open on some pages.
 * Fixed: notices of other plugins were hidden on every admin screen.
+* Fixed: star ratings, slider arrows and some icons showed as empty boxes on sites that do not load Font Awesome elsewhere.
+* Fixed: "Yearly" was misspelled in the Pricing Table widget.
 * Needs WordPress 6.0 and PHP 7.4 or newer.
 
 = 1.2.4 =
@@ -194,11 +190,6 @@ To find the IP address of your server, it asks icanhazip.com, a service of Cloud
 
 = 1.1.2 =
 * Readme.txt updated.
-
-= 1.1.1 =
-* Accordion elementor widget added.
-* WooCommerce hide related product addons added.
-
 
 = 1.1.1 =
 * Accordion elementor widget added.
