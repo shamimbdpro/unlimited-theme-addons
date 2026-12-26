@@ -53,6 +53,10 @@ class Uta_Team extends Widget_Base
      *
      * @return string
      */
+    public function get_style_depends(): array {
+        return [ 'font-awesome', 'uta-team' ];
+    }
+
     public function get_script_depends() {
         $scripts = [];
 
@@ -1885,4 +1889,3 @@ class Uta_Team extends Widget_Base
         echo "</div>";
     }
 }
-Plugin::instance()->widgets_manager->register_widget_type(new Uta_Team());

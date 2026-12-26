@@ -33,12 +33,9 @@ class Uta_Blockquote extends Widget_Base
      *
      * @return string
      */
-    // public function get_style_depends()
-    // {
-    //     $styles = ['uta-infobox'];
-
-    //     return $styles;
-    // }
+    public function get_style_depends(): array {
+        return [ 'font-awesome', 'uta-blockquote' ];
+    }
 
     /**
      * Widget script.
@@ -450,5 +447,3 @@ class Uta_Blockquote extends Widget_Base
 
     }
 }
-
-Plugin::instance()->widgets_manager->register_widget_type(new Uta_Blockquote());

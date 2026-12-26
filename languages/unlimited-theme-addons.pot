@@ -1,265 +1,338 @@
-#, fuzzy
+# Copyright (C) 2026 codepopular
+# This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: \n"
-"POT-Creation-Date: 2022-04-27 15:28+0600\n"
-"PO-Revision-Date: 2020-12-26 00:15+0600\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: en\n"
+"Project-Id-Version: Unlimited Theme Addons 1.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/unlimited-theme-addons\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.0.1\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-KeywordsList: __;_e;__ngettext:1,2;_n:1,2;__ngettext_noop:1,2;"
-"_n_noop:1,2;_c;_nc:4c,1,2;_x:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2;_ex:1,2c;"
-"esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: node_modules\n"
-"X-Poedit-SearchPathExcluded-1: .git\n"
-"X-Poedit-SearchPathExcluded-2: assets\n"
-"X-Poedit-SearchPathExcluded-3: languages\n"
+"POT-Creation-Date: 2026-12-26T10:05:54+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: unlimited-theme-addons\n"
 
-#: admin/template/addons.php:9
-msgid "Enable Template Kit"
-msgstr ""
-
-#: admin/template/addons.php:18
-msgid "Hide Admin Bar in Frontend"
-msgstr ""
-
-#: admin/template/addons.php:27
-msgid "Hide WooCommerce Price"
-msgstr ""
-
-#: admin/template/addons.php:47
-msgid "WooCommerce Direct Checkout"
-msgstr ""
-
-#: admin/template/addons.php:57
-msgid "WC Hide Related Product"
-msgstr ""
-
-#: admin/template/addons.php:67
-msgid "Disable Gutenberg"
-msgstr ""
-
-#: admin/template/premium.php:5
-msgid "Get Premium Version"
-msgstr ""
-
-#: admin/template/premium.php:6
-msgid ""
-"Try out premium version with simple price. currently providing creative "
-"elementor countdown time with paid version."
-msgstr ""
-
-#: admin/template/premium.php:7
-msgid "Buy Pro with $29.79"
-msgstr ""
-
-#: admin/template/support.php:6
-msgid "Get Support Form WordPress.org"
-msgstr ""
-
-#: admin/template/support.php:7
-msgid ""
-"You can create a support ticket on WordPress.org. We are ready to help you "
-"about this plugin."
-msgstr ""
-
-#: admin/template/support.php:8
-msgid "Open Ticket"
-msgstr ""
-
-#: admin/template/support.php:15
-msgid "Get in Touch With Us"
-msgstr ""
-
-#: admin/template/support.php:16
-msgid ""
-"You can directly email us about your estimate query. we are available 24/7 "
-"hours online."
-msgstr ""
-
-#: admin/template/support.php:17
-msgid "Contact Us"
-msgstr ""
-
-#: admin/template/support.php:33
-msgid "5 star ratings"
-msgstr ""
-
-#: admin/template/support.php:34
-msgid ""
-"Please release a review. Our cusotmer positive review inspire us to  to work "
-"24 hours on our pluign."
-msgstr ""
-
-#: admin/template/support.php:35
-msgid "Leave a Review"
-msgstr ""
-
-#: admin/template/widgets.php:9
-msgid "WooCommerce Product Grid"
-msgstr ""
-
-#: admin/template/widgets.php:17
-msgid "WooCommerce Product List"
-msgstr ""
-
-#: admin/template/widgets.php:25
-msgid "WooCommerce Product Search"
-msgstr ""
-
-#: admin/template/widgets.php:33
-msgid "Section Title"
-msgstr ""
-
-#: admin/template/widgets.php:41 inc/elementor/widgets/team/Uta_Team.php:140
-#: inc/elementor/widgets/team/Uta_Team.php:378
-msgid "Team"
-msgstr ""
-
-#: admin/template/widgets.php:49
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:123
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:182
-msgid "Testimonial"
-msgstr ""
-
-#: admin/template/widgets.php:57
-msgid "Video"
-msgstr ""
-
-#: admin/template/widgets.php:65
-msgid "Image Comparison"
-msgstr ""
-
-#: admin/template/widgets.php:73 inc/elementor/widgets/button/Uta_Button.php:79
-#: inc/elementor/widgets/button/Uta_Button.php:203
-msgid "Button"
-msgstr ""
-
-#: admin/template/widgets.php:81
-msgid "Infobox"
-msgstr ""
-
-#: admin/template/widgets.php:89 inc/elementor/widgets/blog/Uta_Blog.php:79
-msgid "Blog"
-msgstr ""
-
-#: admin/template/widgets.php:97
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:140
-msgid "Company Logo"
-msgstr ""
-
-#: admin/template/widgets.php:105
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:70
-msgid "Pricing"
-msgstr ""
-
-#: admin/template/widgets.php:113
-#: inc/elementor/widgets/counterup/Uta_counterup.php:114
-msgid "Counter Up"
-msgstr ""
-
-#: admin/template/widgets.php:121
-msgid "Blockquote"
-msgstr ""
-
-#: admin/template/widgets.php:129
-msgid "Countdown Pro"
-msgstr ""
-
-#: admin/template/widgets.php:137
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:107
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:372
-msgid "Accordion"
-msgstr ""
-
-#: inc/Uta-Helpers.php:78 inc/Uta_Admin.php:46
-msgid "Theme Addons"
-msgstr ""
-
-#: inc/Uta_Admin.php:45
+#. Plugin Name of the plugin
+#: unlimited-theme-addons.php
+#: admin/uta-admin-display.php:37
+#: inc/Uta_Admin.php:59
 msgid "Unlimited Theme Addons"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:46
+#. Plugin URI of the plugin
+#: unlimited-theme-addons.php
+msgid "https://codepopular.com/unlimited-theme-addons"
+msgstr ""
+
+#. Description of the plugin
+#: unlimited-theme-addons.php
+msgid "Elementor widgets, WooCommerce tools and site features in one plugin. Switch on only what you need; nothing else loads."
+msgstr ""
+
+#. Author of the plugin
+#: unlimited-theme-addons.php
+msgid "codepopular"
+msgstr ""
+
+#. Author URI of the plugin
+#: unlimited-theme-addons.php
+msgid "https://www.codepopular.com"
+msgstr ""
+
+#. translators: 1: active modules, 2: all modules.
+#: admin/uta-admin-display.php:42
+#, php-format
+msgid "%1$s of %2$s modules are on. Modules that are off load nothing."
+msgstr ""
+
+#: admin/uta-admin-display.php:50
+#: admin/uta-admin-display.php:116
+msgid "Pro"
+msgstr ""
+
+#: admin/uta-admin-display.php:52
+msgid "See Pro"
+msgstr ""
+
+#: admin/uta-admin-display.php:57
+msgid "Settings sections"
+msgstr ""
+
+#: admin/uta-admin-display.php:58
+msgid "Modules"
+msgstr ""
+
+#: admin/uta-admin-display.php:62
+#: admin/uta-admin-display.php:162
+#: inc/codepopular-promotion.php:81
+msgid "Help"
+msgstr ""
+
+#: admin/uta-admin-display.php:67
+msgid "Categories"
+msgstr ""
+
+#: admin/uta-admin-display.php:68
+msgid "All modules"
+msgstr ""
+
+#: admin/uta-admin-display.php:78
+msgid "Search modules"
+msgstr ""
+
+#: admin/uta-admin-display.php:79
+msgid "Filter by status"
+msgstr ""
+
+#: admin/uta-admin-display.php:80
+msgid "On and off"
+msgstr ""
+
+#: admin/uta-admin-display.php:81
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:190
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:141
+msgid "On"
+msgstr ""
+
+#: admin/uta-admin-display.php:82
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:191
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:142
+msgid "Off"
+msgstr ""
+
+#: admin/uta-admin-display.php:96
+msgid "Turn all on"
+msgstr ""
+
+#: admin/uta-admin-display.php:97
+msgid "Turn all off"
+msgstr ""
+
+#. translators: %s: plugin names.
+#: admin/uta-admin-display.php:124
+#, php-format
+msgid "Needs %s to be active."
+msgstr ""
+
+#: admin/uta-admin-display.php:136
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:251
+#: inc/Uta_Admin.php:280
+msgid "Settings"
+msgstr ""
+
+#: admin/uta-admin-display.php:139
+msgid "Learn more"
+msgstr ""
+
+#: admin/uta-admin-display.php:141
+msgid "Update Pro to use this"
+msgstr ""
+
+#: admin/uta-admin-display.php:149
+msgid "No module matches. Try another word or category."
+msgstr ""
+
+#: admin/uta-admin-display.php:163
+msgid "Elementor widgets appear in the Elementor panel under \"UTA Elements\". Turning a widget off hides it on pages that already use it; your content is kept and comes back when you turn it on."
+msgstr ""
+
+#: admin/uta-admin-display.php:165
+msgid "Ask in the support forum"
+msgstr ""
+
+#: admin/uta-admin-display.php:166
+msgid "Contact us"
+msgstr ""
+
+#: admin/uta-admin-display.php:167
+msgid "Write a review"
+msgstr ""
+
+#: admin/uta-admin-display.php:176
+msgid "Close"
+msgstr ""
+
+#: admin/uta-admin-display.php:180
+msgid "Cancel"
+msgstr ""
+
+#: admin/uta-admin-display.php:181
+#: inc/Uta_Admin.php:107
+msgid "Save settings"
+msgstr ""
+
+#: inc/addons/duplicate-post/duplicate-post.php:44
+msgid "Duplicate"
+msgstr ""
+
+#: inc/addons/duplicate-post/duplicate-post.php:60
+msgid "You are not allowed to duplicate this item."
+msgstr ""
+
+#. translators: %s: title of the original post.
+#: inc/addons/duplicate-post/duplicate-post.php:68
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: inc/addons/duplicate-post/duplicate-post.php:122
+msgid "Copy saved as a draft."
+msgstr ""
+
+#: inc/addons/duplicate-post/duplicate-post.php:124
+msgid "Edit the copy"
+msgstr ""
+
+#: inc/addons/maintenance-mode/maintenance-mode.php:72
+msgid "Maintenance mode is on"
+msgstr ""
+
+#: inc/addons/scroll-to-top/scroll-to-top.php:37
+msgid "Back to top"
+msgstr ""
+
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:50
 msgctxt "Post Type General Name"
 msgid "Template Kit"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:47
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:51
 msgctxt "Post Type Singular Name"
 msgid "Template Kit"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:48
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:49
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:52
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:53
+#: inc/modules-list.php:320
 msgid "Template Kit"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:50
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:54
 msgid "List Archives"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:51
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:55
 msgid "Parent List:"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:52
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:56
 msgid "All Templates"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:53
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:57
 msgid "Add New Template"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:54
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:58
 msgid "Add New"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:55
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:59
 msgid "New UTA Template"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:56
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:60
 msgid "Edit UTA Template"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:57
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:61
 msgid "Update UTA Template"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:58
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:62
 msgid "View UTA Template"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:59
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:63
 msgid "Search UTA Template"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:60
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:64
 msgid "Not found"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:61
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:65
 msgid "Not found in Trash"
 msgstr ""
 
-#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:65
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:69
 msgid "Post List"
 msgstr ""
 
-#: inc/codepopular-promotion.php:12
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:128
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:159
+msgid "Restricted"
+msgstr ""
+
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:231
+msgid "Shortcode"
+msgstr ""
+
+#: inc/addons/uta-template-shortcode/uta-template-shortcode.php:234
+msgid "PHP Code"
+msgstr ""
+
+#: inc/addons/whatsapp-chat/whatsapp-chat.php:42
+msgid "Chat on WhatsApp"
+msgstr ""
+
+#: inc/class-uta-modules.php:48
+msgid "Elementor widgets"
+msgstr ""
+
+#: inc/class-uta-modules.php:49
+msgid "WooCommerce"
+msgstr ""
+
+#: inc/class-uta-modules.php:50
+msgid "Marketing"
+msgstr ""
+
+#: inc/class-uta-modules.php:51
+msgid "Content & editor"
+msgstr ""
+
+#: inc/class-uta-modules.php:52
+msgid "Site & admin tools"
+msgstr ""
+
+#: inc/class-uta-modules.php:53
+msgid "Speed & security"
+msgstr ""
+
+#: inc/codepopular-promotion.php:73
+msgid "Hire"
+msgstr ""
+
+#: inc/codepopular-promotion.php:77
+msgid "Products"
+msgstr ""
+
+#: inc/codepopular-promotion.php:85
+#: inc/elementor/widgets/blog/Uta_Blog.php:76
+msgid "Blog"
+msgstr ""
+
+#: inc/codepopular-promotion.php:126
+msgid "Explore CodePopular"
+msgstr ""
+
+#: inc/codepopular-promotion.php:128
+msgid "CodePopular links"
+msgstr ""
+
+#: inc/codepopular-promotion.php:149
 msgid "Latest from CodePopular"
 msgstr ""
 
-#: inc/codepopular-promotion.php:53
-msgid "Get more WordPress tips & news on our blog..."
+#: inc/codepopular-promotion.php:203
+msgid "News feed is temporarily unavailable. Your site is working normally."
+msgstr ""
+
+#: inc/elementor/elementor.php:25
+msgid "UTA Elements"
 msgstr ""
 
 #: inc/elementor/Trait/Uta_theme_helper.php:33
@@ -267,74 +340,74 @@ msgid "Load More Button Style"
 msgstr ""
 
 #: inc/elementor/Trait/Uta_theme_helper.php:44
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:539
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:701
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:238
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:301
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:380
-#: inc/elementor/widgets/button/Uta_Button.php:213
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:338
-#: inc/elementor/widgets/counterup/Uta_counterup.php:227
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:153
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:267
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:417
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:520
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:226
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:312
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:383
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:428
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:473
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:517
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:623
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:692
-#: inc/elementor/widgets/team/Uta_Team.php:388
-#: inc/elementor/widgets/team/Uta_Team.php:673
-#: inc/elementor/widgets/team/Uta_Team.php:861
-#: inc/elementor/widgets/team/Uta_Team.php:1006
-#: inc/elementor/widgets/team/Uta_Team.php:1141
-#: inc/elementor/widgets/team/Uta_Team.php:1243
-#: inc/elementor/widgets/team/Uta_Team.php:1334
-#: inc/elementor/widgets/team/Uta_Team.php:1424
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:192
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:279
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:448
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:492
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:536
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:536
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:698
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:234
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:297
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:376
+#: inc/elementor/widgets/button/Uta_Button.php:211
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:350
+#: inc/elementor/widgets/counterup/Uta_counterup.php:226
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:150
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:264
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:414
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:516
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:223
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:309
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:379
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:423
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:467
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:510
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:615
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:683
+#: inc/elementor/widgets/team/Uta_Team.php:398
+#: inc/elementor/widgets/team/Uta_Team.php:683
+#: inc/elementor/widgets/team/Uta_Team.php:870
+#: inc/elementor/widgets/team/Uta_Team.php:1014
+#: inc/elementor/widgets/team/Uta_Team.php:1148
+#: inc/elementor/widgets/team/Uta_Team.php:1249
+#: inc/elementor/widgets/team/Uta_Team.php:1339
+#: inc/elementor/widgets/team/Uta_Team.php:1429
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:189
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:276
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:445
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:488
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:531
 msgid "Padding"
 msgstr ""
 
 #: inc/elementor/Trait/Uta_theme_helper.php:56
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:249
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:313
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:392
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:352
-#: inc/elementor/widgets/counterup/Uta_counterup.php:241
-#: inc/elementor/widgets/counterup/Uta_counterup.php:372
-#: inc/elementor/widgets/counterup/Uta_counterup.php:405
-#: inc/elementor/widgets/counterup/Uta_counterup.php:449
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:169
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:240
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:326
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:531
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:707
-#: inc/elementor/widgets/team/Uta_Team.php:413
-#: inc/elementor/widgets/team/Uta_Team.php:688
-#: inc/elementor/widgets/team/Uta_Team.php:835
-#: inc/elementor/widgets/team/Uta_Team.php:981
-#: inc/elementor/widgets/team/Uta_Team.php:1121
-#: inc/elementor/widgets/team/Uta_Team.php:1229
-#: inc/elementor/widgets/team/Uta_Team.php:1320
-#: inc/elementor/widgets/team/Uta_Team.php:1396
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:206
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:293
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:377
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:245
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:309
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:388
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:364
+#: inc/elementor/widgets/counterup/Uta_counterup.php:240
+#: inc/elementor/widgets/counterup/Uta_counterup.php:371
+#: inc/elementor/widgets/counterup/Uta_counterup.php:403
+#: inc/elementor/widgets/counterup/Uta_counterup.php:446
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:166
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:237
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:323
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:524
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:698
+#: inc/elementor/widgets/team/Uta_Team.php:423
+#: inc/elementor/widgets/team/Uta_Team.php:698
+#: inc/elementor/widgets/team/Uta_Team.php:844
+#: inc/elementor/widgets/team/Uta_Team.php:989
+#: inc/elementor/widgets/team/Uta_Team.php:1128
+#: inc/elementor/widgets/team/Uta_Team.php:1235
+#: inc/elementor/widgets/team/Uta_Team.php:1325
+#: inc/elementor/widgets/team/Uta_Team.php:1401
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:203
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:290
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:374
 msgid "Margin"
 msgstr ""
 
 #: inc/elementor/Trait/Uta_theme_helper.php:75
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:682
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:454
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:506
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:673
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:451
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:503
 msgid "Normal"
 msgstr ""
 
@@ -349,83 +422,83 @@ msgid "Background Color"
 msgstr ""
 
 #: inc/elementor/Trait/Uta_theme_helper.php:105
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:398
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:506
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:261
-#: inc/elementor/widgets/button/Uta_Button.php:413
-#: inc/elementor/widgets/button/Uta_Button.php:458
-#: inc/elementor/widgets/button/Uta_Button.php:503
-#: inc/elementor/widgets/button/Uta_Button.php:549
-#: inc/elementor/widgets/button/Uta_Button.php:594
-#: inc/elementor/widgets/button/Uta_Button.php:638
-#: inc/elementor/widgets/button/Uta_Button.php:683
-#: inc/elementor/widgets/button/Uta_Button.php:727
-#: inc/elementor/widgets/button/Uta_Button.php:771
-#: inc/elementor/widgets/button/Uta_Button.php:815
-#: inc/elementor/widgets/button/Uta_Button.php:869
-#: inc/elementor/widgets/button/Uta_Button.php:914
-#: inc/elementor/widgets/button/Uta_Button.php:959
-#: inc/elementor/widgets/button/Uta_Button.php:1005
-#: inc/elementor/widgets/button/Uta_Button.php:1050
-#: inc/elementor/widgets/button/Uta_Button.php:1094
-#: inc/elementor/widgets/button/Uta_Button.php:1169
-#: inc/elementor/widgets/button/Uta_Button.php:1213
-#: inc/elementor/widgets/button/Uta_Button.php:1257
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:367
-#: inc/elementor/widgets/counterup/Uta_counterup.php:270
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:186
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:255
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:575
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:767
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:837
-#: inc/elementor/widgets/team/Uta_Team.php:439
-#: inc/elementor/widgets/team/Uta_Team.php:704
-#: inc/elementor/widgets/team/Uta_Team.php:1591
-#: inc/elementor/widgets/team/Uta_Team.php:1702
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:221
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:308
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:392
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:395
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:503
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:257
+#: inc/elementor/widgets/button/Uta_Button.php:402
+#: inc/elementor/widgets/button/Uta_Button.php:447
+#: inc/elementor/widgets/button/Uta_Button.php:492
+#: inc/elementor/widgets/button/Uta_Button.php:538
+#: inc/elementor/widgets/button/Uta_Button.php:583
+#: inc/elementor/widgets/button/Uta_Button.php:627
+#: inc/elementor/widgets/button/Uta_Button.php:672
+#: inc/elementor/widgets/button/Uta_Button.php:716
+#: inc/elementor/widgets/button/Uta_Button.php:760
+#: inc/elementor/widgets/button/Uta_Button.php:804
+#: inc/elementor/widgets/button/Uta_Button.php:858
+#: inc/elementor/widgets/button/Uta_Button.php:903
+#: inc/elementor/widgets/button/Uta_Button.php:948
+#: inc/elementor/widgets/button/Uta_Button.php:994
+#: inc/elementor/widgets/button/Uta_Button.php:1039
+#: inc/elementor/widgets/button/Uta_Button.php:1083
+#: inc/elementor/widgets/button/Uta_Button.php:1158
+#: inc/elementor/widgets/button/Uta_Button.php:1202
+#: inc/elementor/widgets/button/Uta_Button.php:1246
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:379
+#: inc/elementor/widgets/counterup/Uta_counterup.php:269
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:183
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:252
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:567
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:757
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:827
+#: inc/elementor/widgets/team/Uta_Team.php:449
+#: inc/elementor/widgets/team/Uta_Team.php:714
+#: inc/elementor/widgets/team/Uta_Team.php:1596
+#: inc/elementor/widgets/team/Uta_Team.php:1707
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:218
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:305
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:389
 msgid "Border"
 msgstr ""
 
 #: inc/elementor/Trait/Uta_theme_helper.php:113
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:407
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:517
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:391
-#: inc/elementor/widgets/counterup/Uta_counterup.php:292
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:199
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:381
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:265
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:585
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:779
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:847
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:258
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:274
-#: inc/elementor/widgets/team/Uta_Team.php:461
-#: inc/elementor/widgets/team/Uta_Team.php:716
-#: inc/elementor/widgets/team/Uta_Team.php:1614
-#: inc/elementor/widgets/team/Uta_Team.php:1725
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:231
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:318
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:402
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:404
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:514
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:403
+#: inc/elementor/widgets/counterup/Uta_counterup.php:291
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:196
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:378
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:262
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:577
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:769
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:837
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:255
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:271
+#: inc/elementor/widgets/team/Uta_Team.php:471
+#: inc/elementor/widgets/team/Uta_Team.php:726
+#: inc/elementor/widgets/team/Uta_Team.php:1619
+#: inc/elementor/widgets/team/Uta_Team.php:1730
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:228
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:315
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:399
 msgid "Border Radius"
 msgstr ""
 
 #: inc/elementor/Trait/Uta_theme_helper.php:137
-#: inc/elementor/widgets/button/Uta_Button.php:829
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:798
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:505
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:555
-#: inc/elementor/widgets/team/Uta_Team.php:591
-#: inc/elementor/widgets/team/Uta_Team.php:765
-#: inc/elementor/widgets/team/Uta_Team.php:1642
+#: inc/elementor/widgets/button/Uta_Button.php:818
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:788
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:502
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:552
+#: inc/elementor/widgets/team/Uta_Team.php:601
+#: inc/elementor/widgets/team/Uta_Team.php:775
+#: inc/elementor/widgets/team/Uta_Team.php:1647
 msgid "Hover"
 msgstr ""
 
 #: inc/elementor/Trait/Uta_theme_helper.php:166
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:653
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:538
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:588
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:644
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:535
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:585
 msgid "Border Color"
 msgstr ""
 
@@ -434,308 +507,308 @@ msgid "Button Alignment"
 msgstr ""
 
 #: inc/elementor/Trait/Uta_theme_helper.php:194
-#: inc/elementor/widgets/button/Uta_Button.php:167
-#: inc/elementor/widgets/team/Uta_Team.php:334
-#: inc/elementor/widgets/title/Uta_Title.php:112
+#: inc/elementor/widgets/button/Uta_Button.php:166
+#: inc/elementor/widgets/team/Uta_Team.php:344
+#: inc/elementor/widgets/title/Uta_Title.php:109
 msgid "Left"
 msgstr ""
 
 #: inc/elementor/Trait/Uta_theme_helper.php:198
-#: inc/elementor/widgets/button/Uta_Button.php:171
-#: inc/elementor/widgets/team/Uta_Team.php:338
-#: inc/elementor/widgets/title/Uta_Title.php:116
+#: inc/elementor/widgets/button/Uta_Button.php:170
+#: inc/elementor/widgets/team/Uta_Team.php:348
+#: inc/elementor/widgets/title/Uta_Title.php:113
 msgid "Center"
 msgstr ""
 
 #: inc/elementor/Trait/Uta_theme_helper.php:202
-#: inc/elementor/widgets/button/Uta_Button.php:175
-#: inc/elementor/widgets/team/Uta_Team.php:342
-#: inc/elementor/widgets/title/Uta_Title.php:120
+#: inc/elementor/widgets/button/Uta_Button.php:174
+#: inc/elementor/widgets/team/Uta_Team.php:352
+#: inc/elementor/widgets/title/Uta_Title.php:117
 msgid "Right"
-msgstr ""
-
-#: inc/elementor/elementor.php:25
-msgid "uta Elements"
 msgstr ""
 
 #: inc/elementor/widgets/accordion/Uta_Accordion.php:19
 msgid "UTA Accordion"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:115
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:125
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:83
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:104
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:369
+#: inc/modules-list.php:86
+msgid "Accordion"
+msgstr ""
+
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:112
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:122
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:80
 msgid "Layouts"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:118
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:128
-#: inc/elementor/widgets/button/Uta_Button.php:90
-#: inc/elementor/widgets/button/Uta_Button.php:374
-#: inc/elementor/widgets/counterup/Uta_counterup.php:125
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:86
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:80
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:187
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:204
-#: inc/elementor/widgets/team/Uta_Team.php:162
-#: inc/elementor/widgets/team/Uta_Team.php:528
-#: inc/elementor/widgets/team/Uta_Team.php:739
-#: inc/elementor/widgets/team/Uta_Team.php:1507
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:78
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:115
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:125
+#: inc/elementor/widgets/button/Uta_Button.php:89
+#: inc/elementor/widgets/button/Uta_Button.php:363
+#: inc/elementor/widgets/counterup/Uta_counterup.php:124
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:83
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:77
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:184
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:201
+#: inc/elementor/widgets/team/Uta_Team.php:172
+#: inc/elementor/widgets/team/Uta_Team.php:538
+#: inc/elementor/widgets/team/Uta_Team.php:749
+#: inc/elementor/widgets/team/Uta_Team.php:1512
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:75
 msgid "Default"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:129
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:126
 msgid "Title & Description"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:131
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:128
 msgid "Accordion Title."
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:142
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:139
 msgid "Content Type"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:146
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:159
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:648
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:510
-#: inc/elementor/widgets/team/Uta_Team.php:660
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:438
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:143
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:156
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:645
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:506
+#: inc/elementor/widgets/team/Uta_Team.php:670
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:435
 msgid "Content"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:147
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:232
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:367
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:144
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:229
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:364
 msgid "Image"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:161
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:158
 msgid "Accordion content"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:172
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:169
 msgid "Choose Widget"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:192
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:189
 msgid "Choose Section"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:212
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:209
 msgid "Choose Template"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:255
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:252
 msgid "Accordion Items"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:260
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:257
 msgid "How much does a website cost?"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:261
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:265
-msgid ""
-"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, "
-"luctus nec ullamcorper mattis, pulvinar dapibus leo."
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:258
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:262
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo."
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:264
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:261
 msgid "How to use Unlimited Theme Addon?"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:277
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:561
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:139
-#: inc/elementor/widgets/button/Uta_Button.php:117
-#: inc/elementor/widgets/button/Uta_Button.php:129
-#: inc/elementor/widgets/counterup/Uta_counterup.php:188
-#: inc/elementor/widgets/counterup/Uta_counterup.php:199
-#: inc/elementor/widgets/counterup/Uta_counterup.php:307
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:107
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:274
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:558
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:136
+#: inc/elementor/widgets/button/Uta_Button.php:116
+#: inc/elementor/widgets/button/Uta_Button.php:128
+#: inc/elementor/widgets/counterup/Uta_counterup.php:187
+#: inc/elementor/widgets/counterup/Uta_counterup.php:198
+#: inc/elementor/widgets/counterup/Uta_counterup.php:306
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:104
 msgid "Icon"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:305
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:302
 msgid "Active Icon"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:335
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:332
 msgid "Toggle Speed (ms)"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:346
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:343
 msgid "Open First Item by Default"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:348
-#: inc/elementor/widgets/button/Uta_Button.php:119
-#: inc/elementor/widgets/button/Uta_Button.php:153
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:154
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:182
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:261
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:274
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:287
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:312
-#: inc/elementor/widgets/counterup/Uta_counterup.php:190
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:345
+#: inc/elementor/widgets/button/Uta_Button.php:118
+#: inc/elementor/widgets/button/Uta_Button.php:152
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:166
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:194
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:273
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:286
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:299
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:324
+#: inc/elementor/widgets/counterup/Uta_counterup.php:189
 msgid "Yes"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:349
-#: inc/elementor/widgets/button/Uta_Button.php:120
-#: inc/elementor/widgets/button/Uta_Button.php:154
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:155
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:183
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:262
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:275
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:288
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:313
-#: inc/elementor/widgets/counterup/Uta_counterup.php:191
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:346
+#: inc/elementor/widgets/button/Uta_Button.php:119
+#: inc/elementor/widgets/button/Uta_Button.php:153
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:167
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:195
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:274
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:287
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:300
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:325
+#: inc/elementor/widgets/counterup/Uta_counterup.php:190
 msgid "No"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:380
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:377
 msgid "Item Spacing"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:434
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:151
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:153
-#: inc/elementor/widgets/counterup/Uta_counterup.php:178
-#: inc/elementor/widgets/counterup/Uta_counterup.php:430
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:119
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:407
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:92
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:302
-#: inc/elementor/widgets/title/Uta_Title.php:81
-#: inc/elementor/widgets/title/Uta_Title.php:89
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:431
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:148
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:150
+#: inc/elementor/widgets/counterup/Uta_counterup.php:177
+#: inc/elementor/widgets/counterup/Uta_counterup.php:428
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:116
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:404
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:89
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:299
+#: inc/elementor/widgets/title/Uta_Title.php:78
+#: inc/elementor/widgets/title/Uta_Title.php:86
 msgid "Title"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:442
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:656
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:204
-#: inc/elementor/widgets/button/Uta_Button.php:396
-#: inc/elementor/widgets/button/Uta_Button.php:441
-#: inc/elementor/widgets/button/Uta_Button.php:486
-#: inc/elementor/widgets/button/Uta_Button.php:532
-#: inc/elementor/widgets/button/Uta_Button.php:577
-#: inc/elementor/widgets/button/Uta_Button.php:621
-#: inc/elementor/widgets/button/Uta_Button.php:666
-#: inc/elementor/widgets/button/Uta_Button.php:710
-#: inc/elementor/widgets/button/Uta_Button.php:754
-#: inc/elementor/widgets/button/Uta_Button.php:798
-#: inc/elementor/widgets/button/Uta_Button.php:852
-#: inc/elementor/widgets/button/Uta_Button.php:897
-#: inc/elementor/widgets/button/Uta_Button.php:942
-#: inc/elementor/widgets/button/Uta_Button.php:988
-#: inc/elementor/widgets/button/Uta_Button.php:1033
-#: inc/elementor/widgets/button/Uta_Button.php:1077
-#: inc/elementor/widgets/button/Uta_Button.php:1122
-#: inc/elementor/widgets/button/Uta_Button.php:1152
-#: inc/elementor/widgets/button/Uta_Button.php:1196
-#: inc/elementor/widgets/button/Uta_Button.php:1240
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:414
-#: inc/elementor/widgets/counterup/Uta_counterup.php:254
-#: inc/elementor/widgets/counterup/Uta_counterup.php:337
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:227
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:312
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:288
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:561
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:737
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:808
-#: inc/elementor/widgets/team/Uta_Team.php:537
-#: inc/elementor/widgets/team/Uta_Team.php:600
-#: inc/elementor/widgets/team/Uta_Team.php:748
-#: inc/elementor/widgets/team/Uta_Team.php:774
-#: inc/elementor/widgets/team/Uta_Team.php:1563
-#: inc/elementor/widgets/team/Uta_Team.php:1676
-#: inc/elementor/widgets/team/Uta_Team.php:1777
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:253
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:340
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:439
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:653
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:201
+#: inc/elementor/widgets/button/Uta_Button.php:385
+#: inc/elementor/widgets/button/Uta_Button.php:430
+#: inc/elementor/widgets/button/Uta_Button.php:475
+#: inc/elementor/widgets/button/Uta_Button.php:521
+#: inc/elementor/widgets/button/Uta_Button.php:566
+#: inc/elementor/widgets/button/Uta_Button.php:610
+#: inc/elementor/widgets/button/Uta_Button.php:655
+#: inc/elementor/widgets/button/Uta_Button.php:699
+#: inc/elementor/widgets/button/Uta_Button.php:743
+#: inc/elementor/widgets/button/Uta_Button.php:787
+#: inc/elementor/widgets/button/Uta_Button.php:841
+#: inc/elementor/widgets/button/Uta_Button.php:886
+#: inc/elementor/widgets/button/Uta_Button.php:931
+#: inc/elementor/widgets/button/Uta_Button.php:977
+#: inc/elementor/widgets/button/Uta_Button.php:1022
+#: inc/elementor/widgets/button/Uta_Button.php:1066
+#: inc/elementor/widgets/button/Uta_Button.php:1111
+#: inc/elementor/widgets/button/Uta_Button.php:1141
+#: inc/elementor/widgets/button/Uta_Button.php:1185
+#: inc/elementor/widgets/button/Uta_Button.php:1229
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:426
+#: inc/elementor/widgets/counterup/Uta_counterup.php:253
+#: inc/elementor/widgets/counterup/Uta_counterup.php:336
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:224
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:309
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:285
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:553
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:727
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:798
+#: inc/elementor/widgets/team/Uta_Team.php:547
+#: inc/elementor/widgets/team/Uta_Team.php:610
+#: inc/elementor/widgets/team/Uta_Team.php:758
+#: inc/elementor/widgets/team/Uta_Team.php:784
+#: inc/elementor/widgets/team/Uta_Team.php:1568
+#: inc/elementor/widgets/team/Uta_Team.php:1681
+#: inc/elementor/widgets/team/Uta_Team.php:1782
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:250
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:337
 msgid "Background"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:453
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:450
 msgid "Active Background"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:464
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:592
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:667
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:224
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:288
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:367
-#: inc/elementor/widgets/button/Uta_Button.php:382
-#: inc/elementor/widgets/button/Uta_Button.php:427
-#: inc/elementor/widgets/button/Uta_Button.php:472
-#: inc/elementor/widgets/button/Uta_Button.php:518
-#: inc/elementor/widgets/button/Uta_Button.php:563
-#: inc/elementor/widgets/button/Uta_Button.php:607
-#: inc/elementor/widgets/button/Uta_Button.php:652
-#: inc/elementor/widgets/button/Uta_Button.php:696
-#: inc/elementor/widgets/button/Uta_Button.php:740
-#: inc/elementor/widgets/button/Uta_Button.php:784
-#: inc/elementor/widgets/button/Uta_Button.php:838
-#: inc/elementor/widgets/button/Uta_Button.php:883
-#: inc/elementor/widgets/button/Uta_Button.php:928
-#: inc/elementor/widgets/button/Uta_Button.php:974
-#: inc/elementor/widgets/button/Uta_Button.php:1019
-#: inc/elementor/widgets/button/Uta_Button.php:1063
-#: inc/elementor/widgets/button/Uta_Button.php:1108
-#: inc/elementor/widgets/button/Uta_Button.php:1138
-#: inc/elementor/widgets/button/Uta_Button.php:1182
-#: inc/elementor/widgets/button/Uta_Button.php:1226
-#: inc/elementor/widgets/counterup/Uta_counterup.php:348
-#: inc/elementor/widgets/counterup/Uta_counterup.php:417
-#: inc/elementor/widgets/counterup/Uta_counterup.php:461
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:290
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:462
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:565
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:346
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:403
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:448
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:493
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:551
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:643
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:751
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:822
-#: inc/elementor/widgets/team/Uta_Team.php:887
-#: inc/elementor/widgets/team/Uta_Team.php:1031
-#: inc/elementor/widgets/team/Uta_Team.php:1160
-#: inc/elementor/widgets/team/Uta_Team.php:1257
-#: inc/elementor/widgets/team/Uta_Team.php:1348
-#: inc/elementor/widgets/team/Uta_Team.php:1651
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:468
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:512
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:556
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:461
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:589
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:664
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:220
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:284
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:363
+#: inc/elementor/widgets/button/Uta_Button.php:371
+#: inc/elementor/widgets/button/Uta_Button.php:416
+#: inc/elementor/widgets/button/Uta_Button.php:461
+#: inc/elementor/widgets/button/Uta_Button.php:507
+#: inc/elementor/widgets/button/Uta_Button.php:552
+#: inc/elementor/widgets/button/Uta_Button.php:596
+#: inc/elementor/widgets/button/Uta_Button.php:641
+#: inc/elementor/widgets/button/Uta_Button.php:685
+#: inc/elementor/widgets/button/Uta_Button.php:729
+#: inc/elementor/widgets/button/Uta_Button.php:773
+#: inc/elementor/widgets/button/Uta_Button.php:827
+#: inc/elementor/widgets/button/Uta_Button.php:872
+#: inc/elementor/widgets/button/Uta_Button.php:917
+#: inc/elementor/widgets/button/Uta_Button.php:963
+#: inc/elementor/widgets/button/Uta_Button.php:1008
+#: inc/elementor/widgets/button/Uta_Button.php:1052
+#: inc/elementor/widgets/button/Uta_Button.php:1097
+#: inc/elementor/widgets/button/Uta_Button.php:1127
+#: inc/elementor/widgets/button/Uta_Button.php:1171
+#: inc/elementor/widgets/button/Uta_Button.php:1215
+#: inc/elementor/widgets/counterup/Uta_counterup.php:347
+#: inc/elementor/widgets/counterup/Uta_counterup.php:415
+#: inc/elementor/widgets/counterup/Uta_counterup.php:458
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:287
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:458
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:560
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:342
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:398
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:442
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:486
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:543
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:634
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:741
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:812
+#: inc/elementor/widgets/team/Uta_Team.php:896
+#: inc/elementor/widgets/team/Uta_Team.php:1039
+#: inc/elementor/widgets/team/Uta_Team.php:1167
+#: inc/elementor/widgets/team/Uta_Team.php:1263
+#: inc/elementor/widgets/team/Uta_Team.php:1353
+#: inc/elementor/widgets/team/Uta_Team.php:1656
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:464
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:507
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:550
 msgid "Color"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:477
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:604
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:474
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:601
 msgid "Active Color"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:572
-#: inc/elementor/widgets/button/Uta_Button.php:163
-#: inc/elementor/widgets/team/Uta_Team.php:330
-#: inc/elementor/widgets/title/Uta_Title.php:108
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:569
+#: inc/elementor/widgets/button/Uta_Button.php:162
+#: inc/elementor/widgets/team/Uta_Team.php:340
+#: inc/elementor/widgets/title/Uta_Title.php:105
 msgid "Alignment"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:576
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:573
 msgid "Start"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:580
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:577
 msgid "End"
 msgstr ""
 
-#: inc/elementor/widgets/accordion/Uta_Accordion.php:616
+#: inc/elementor/widgets/accordion/Uta_Accordion.php:613
 msgid "Spacing"
 msgstr ""
 
@@ -743,87 +816,84 @@ msgstr ""
 msgid "UTA Blockquote"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:118
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:115
 msgid "Block Quote"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:129
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:126
 msgid "Style-1 (Coming Soon)"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:130
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:127
 msgid "Style-2 (Coming Soon)"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:164
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:161
 msgid "Quote Text"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:166
-msgid ""
-"We release a new feature on an almost weekly basis, but it's always "
-"thrilling to read the positive feedback from our users. What do you think of "
-"our Blockquote widget?"
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:163
+msgid "We release a new feature on an almost weekly basis, but it's always thrilling to read the positive feedback from our users. What do you think of our Blockquote widget?"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:174
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:171
 msgid "Quote Speaker Name"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:176
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:173
 msgid "Shamim Hasan"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:195
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:192
 msgid "Blockquote Style"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:215
-#: inc/elementor/widgets/button/Uta_Button.php:236
-#: inc/elementor/widgets/button/Uta_Button.php:249
-#: inc/elementor/widgets/button/Uta_Button.php:262
-#: inc/elementor/widgets/button/Uta_Button.php:275
-#: inc/elementor/widgets/button/Uta_Button.php:288
-#: inc/elementor/widgets/button/Uta_Button.php:301
-#: inc/elementor/widgets/button/Uta_Button.php:314
-#: inc/elementor/widgets/button/Uta_Button.php:327
-#: inc/elementor/widgets/button/Uta_Button.php:340
-#: inc/elementor/widgets/button/Uta_Button.php:353
-#: inc/elementor/widgets/counterup/Uta_counterup.php:394
-#: inc/elementor/widgets/counterup/Uta_counterup.php:438
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:441
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:544
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:338
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:395
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:440
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:485
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:543
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:635
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:723
-#: inc/elementor/widgets/team/Uta_Team.php:811
-#: inc/elementor/widgets/team/Uta_Team.php:958
-#: inc/elementor/widgets/team/Uta_Team.php:1104
-#: inc/elementor/widgets/team/Uta_Team.php:1218
-#: inc/elementor/widgets/team/Uta_Team.php:1309
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:460
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:504
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:548
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:212
+#: inc/elementor/widgets/button/Uta_Button.php:234
+#: inc/elementor/widgets/button/Uta_Button.php:247
+#: inc/elementor/widgets/button/Uta_Button.php:259
+#: inc/elementor/widgets/button/Uta_Button.php:271
+#: inc/elementor/widgets/button/Uta_Button.php:283
+#: inc/elementor/widgets/button/Uta_Button.php:295
+#: inc/elementor/widgets/button/Uta_Button.php:307
+#: inc/elementor/widgets/button/Uta_Button.php:319
+#: inc/elementor/widgets/button/Uta_Button.php:331
+#: inc/elementor/widgets/button/Uta_Button.php:343
+#: inc/elementor/widgets/counterup/Uta_counterup.php:393
+#: inc/elementor/widgets/counterup/Uta_counterup.php:436
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:438
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:540
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:335
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:391
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:435
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:479
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:536
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:627
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:714
+#: inc/elementor/widgets/team/Uta_Team.php:821
+#: inc/elementor/widgets/team/Uta_Team.php:967
+#: inc/elementor/widgets/team/Uta_Team.php:1112
+#: inc/elementor/widgets/team/Uta_Team.php:1225
+#: inc/elementor/widgets/team/Uta_Team.php:1315
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:457
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:500
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:543
 msgid "Typography"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:280
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:276
 msgid "Blockquote Icon Style"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:325
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:321
 msgid "Icon Font Size"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:359
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:355
 msgid "Blockquote Speaker Style"
 msgstr ""
 
-#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:404
+#: inc/elementor/widgets/blockquote/Uta_Blockquote.php:400
 msgid "Speaker Font Size"
 msgstr ""
 
@@ -831,63 +901,63 @@ msgstr ""
 msgid "UTA Blog"
 msgstr ""
 
-#: inc/elementor/widgets/blog/Uta_Blog.php:86
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:170
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:167
+#: inc/elementor/widgets/blog/Uta_Blog.php:83
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:167
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:164
 msgid "Order"
 msgstr ""
 
-#: inc/elementor/widgets/blog/Uta_Blog.php:90
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:174
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:171
+#: inc/elementor/widgets/blog/Uta_Blog.php:87
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:171
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:168
 msgid "Ascending"
 msgstr ""
 
-#: inc/elementor/widgets/blog/Uta_Blog.php:91
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:175
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:172
+#: inc/elementor/widgets/blog/Uta_Blog.php:88
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:172
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:169
 msgid "Descending"
 msgstr ""
 
-#: inc/elementor/widgets/blog/Uta_Blog.php:99
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:118
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:119
+#: inc/elementor/widgets/blog/Uta_Blog.php:96
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:115
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:116
 msgid "Columns"
+msgstr ""
+
+#: inc/elementor/widgets/blog/Uta_Blog.php:100
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:119
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:120
+msgid "1"
+msgstr ""
+
+#: inc/elementor/widgets/blog/Uta_Blog.php:101
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:120
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:121
+msgid "2"
+msgstr ""
+
+#: inc/elementor/widgets/blog/Uta_Blog.php:102
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:121
+msgid "3"
 msgstr ""
 
 #: inc/elementor/widgets/blog/Uta_Blog.php:103
 #: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:122
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:123
-msgid "1"
+msgid "4"
 msgstr ""
 
 #: inc/elementor/widgets/blog/Uta_Blog.php:104
 #: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:123
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:124
-msgid "2"
+msgid "5"
 msgstr ""
 
 #: inc/elementor/widgets/blog/Uta_Blog.php:105
 #: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:124
-msgid "3"
-msgstr ""
-
-#: inc/elementor/widgets/blog/Uta_Blog.php:106
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:125
-msgid "4"
-msgstr ""
-
-#: inc/elementor/widgets/blog/Uta_Blog.php:107
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:126
-msgid "5"
-msgstr ""
-
-#: inc/elementor/widgets/blog/Uta_Blog.php:108
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:127
 msgid "6"
 msgstr ""
 
-#: inc/elementor/widgets/blog/Uta_Blog.php:118
+#: inc/elementor/widgets/blog/Uta_Blog.php:115
 msgid "Post Count"
 msgstr ""
 
@@ -895,264 +965,270 @@ msgstr ""
 msgid "UTA Button"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:87
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:667
+#: inc/elementor/widgets/button/Uta_Button.php:78
+#: inc/elementor/widgets/button/Uta_Button.php:202
+#: inc/modules-list.php:32
+msgid "Button"
+msgstr ""
+
+#: inc/elementor/widgets/button/Uta_Button.php:86
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:658
 msgid "Button Style"
+msgstr ""
+
+#: inc/elementor/widgets/button/Uta_Button.php:90
+#: inc/elementor/widgets/counterup/Uta_counterup.php:125
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:84
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:78
+#: inc/elementor/widgets/team/Uta_Team.php:173
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:76
+msgid "Style-1"
 msgstr ""
 
 #: inc/elementor/widgets/button/Uta_Button.php:91
 #: inc/elementor/widgets/counterup/Uta_counterup.php:126
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:87
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:81
-#: inc/elementor/widgets/team/Uta_Team.php:163
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:79
-msgid "Style-1"
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:85
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:79
+#: inc/elementor/widgets/team/Uta_Team.php:174
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:77
+msgid "Style-2"
 msgstr ""
 
 #: inc/elementor/widgets/button/Uta_Button.php:92
 #: inc/elementor/widgets/counterup/Uta_counterup.php:127
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:88
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:82
-#: inc/elementor/widgets/team/Uta_Team.php:164
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:80
-msgid "Style-2"
-msgstr ""
-
-#: inc/elementor/widgets/button/Uta_Button.php:93
-#: inc/elementor/widgets/counterup/Uta_counterup.php:128
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:89
-#: inc/elementor/widgets/team/Uta_Team.php:165
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:81
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:86
+#: inc/elementor/widgets/team/Uta_Team.php:175
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:78
 msgid "Style-3"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:94
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:90
-#: inc/elementor/widgets/team/Uta_Team.php:166
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:82
+#: inc/elementor/widgets/button/Uta_Button.php:93
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:87
+#: inc/elementor/widgets/team/Uta_Team.php:176
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:79
 msgid "Style-4"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:95
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:91
-#: inc/elementor/widgets/team/Uta_Team.php:167
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:83
+#: inc/elementor/widgets/button/Uta_Button.php:94
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:88
+#: inc/elementor/widgets/team/Uta_Team.php:177
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:80
 msgid "Style-5"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:96
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:92
-#: inc/elementor/widgets/team/Uta_Team.php:168
+#: inc/elementor/widgets/button/Uta_Button.php:95
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:89
+#: inc/elementor/widgets/team/Uta_Team.php:178
 msgid "Style-6"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:97
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:93
-#: inc/elementor/widgets/team/Uta_Team.php:169
+#: inc/elementor/widgets/button/Uta_Button.php:96
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:90
+#: inc/elementor/widgets/team/Uta_Team.php:179
 msgid "Style-7"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:98
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:94
-#: inc/elementor/widgets/team/Uta_Team.php:170
+#: inc/elementor/widgets/button/Uta_Button.php:97
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:91
+#: inc/elementor/widgets/team/Uta_Team.php:180
 msgid "Style-8"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:108
+#: inc/elementor/widgets/button/Uta_Button.php:107
 msgid "Button Text"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:110
+#: inc/elementor/widgets/button/Uta_Button.php:109
 msgid "Raed More"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:142
+#: inc/elementor/widgets/button/Uta_Button.php:141
 msgid "Button URL"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:151
+#: inc/elementor/widgets/button/Uta_Button.php:150
 msgid "Popup Video"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:188
+#: inc/elementor/widgets/button/Uta_Button.php:187
 msgid "Drop Shadow"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:190
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:167
+#: inc/elementor/widgets/button/Uta_Button.php:189
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:164
 msgid "Show"
 msgstr ""
 
-#: inc/elementor/widgets/button/Uta_Button.php:191
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:168
+#: inc/elementor/widgets/button/Uta_Button.php:190
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:165
 msgid "Hide"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:26
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:28
 msgid "UTA Company Logo"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:96
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:108
 msgid "Logo"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:104
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:116
 msgid "Slide Style "
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:108
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:120
 msgid "Style Default"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:109
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:121
 msgid "Style 1"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:110
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:122
 msgid "Style 2"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:111
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:123
 msgid "Style 3"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:112
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:124
 msgid "Style 4"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:113
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:125
 msgid "Style 5"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:114
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:126
 msgid "Style 6"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:115
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:127
 msgid "Style 7"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:116
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:128
 msgid "Style 8"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:117
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:129
 msgid "Style 9"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:118
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:130
 msgid "Style 10"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:129
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:141
 msgid "Company Name"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:131
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:143
 msgid "List Title"
 msgstr ""
 
 #: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:152
+msgid "Company Logo"
+msgstr ""
+
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:164
 msgid "Enable Hover Logo"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:165
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:177
 msgid "Hover Logo"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:180
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:192
 msgid "Enable Link"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:192
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:204
 msgid "Link"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:194
-#: inc/elementor/widgets/team/Uta_Team.php:283
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:206
+#: inc/elementor/widgets/team/Uta_Team.php:293
 msgid "https://your-link.com"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:207
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:219
 msgid "Repeater List"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:212
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:224
 msgid "Title #1"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:215
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:227
 msgid "Title #2"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:218
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:230
 msgid "Title #3"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:221
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:233
 msgid "Title #4"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:224
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:236
 msgid "Title #5"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:239
-msgid "Settings"
-msgstr ""
-
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:248
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:154
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:260
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:151
 msgid "Slide Show"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:259
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:271
 msgid "Display Arrow"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:272
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:284
 msgid "Slide Dots"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:285
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:297
 msgid "Auto Play"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:299
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:311
 msgid "Auto Play Speed"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:310
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:322
 msgid "Infinite Scroll"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:328
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:340
 msgid "Style"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:378
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:390
 msgid "Hover Border"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:406
-#: inc/elementor/widgets/counterup/Uta_counterup.php:282
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:216
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:280
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:600
-#: inc/elementor/widgets/team/Uta_Team.php:566
-#: inc/elementor/widgets/team/Uta_Team.php:625
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:246
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:333
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:417
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:418
+#: inc/elementor/widgets/counterup/Uta_counterup.php:281
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:213
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:277
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:592
+#: inc/elementor/widgets/team/Uta_Team.php:576
+#: inc/elementor/widgets/team/Uta_Team.php:635
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:243
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:330
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:414
 msgid "Box Shadow"
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:425
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:437
 msgid "Background Hover "
 msgstr ""
 
-#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:438
-#: inc/elementor/widgets/team/Uta_Team.php:1450
+#: inc/elementor/widgets/client-logo/Uta_Client_Logo.php:450
+#: inc/elementor/widgets/team/Uta_Team.php:1455
 msgid "Width"
 msgstr ""
 
@@ -1160,39 +1236,44 @@ msgstr ""
 msgid "UTA Counter Up"
 msgstr ""
 
-#: inc/elementor/widgets/counterup/Uta_counterup.php:122
+#: inc/elementor/widgets/counterup/Uta_counterup.php:113
+#: inc/modules-list.php:95
+msgid "Counter Up"
+msgstr ""
+
+#: inc/elementor/widgets/counterup/Uta_counterup.php:121
 msgid "Countr Up Style"
 msgstr ""
 
-#: inc/elementor/widgets/counterup/Uta_counterup.php:138
+#: inc/elementor/widgets/counterup/Uta_counterup.php:137
 msgid "Starting Number"
 msgstr ""
 
-#: inc/elementor/widgets/counterup/Uta_counterup.php:148
+#: inc/elementor/widgets/counterup/Uta_counterup.php:147
 msgid "Ends Number"
 msgstr ""
 
-#: inc/elementor/widgets/counterup/Uta_counterup.php:158
+#: inc/elementor/widgets/counterup/Uta_counterup.php:157
 msgid "Number Suffix"
 msgstr ""
 
-#: inc/elementor/widgets/counterup/Uta_counterup.php:216
+#: inc/elementor/widgets/counterup/Uta_counterup.php:215
 msgid "Counter Up Box"
 msgstr ""
 
-#: inc/elementor/widgets/counterup/Uta_counterup.php:315
+#: inc/elementor/widgets/counterup/Uta_counterup.php:314
 msgid "Box Width"
 msgstr ""
 
-#: inc/elementor/widgets/counterup/Uta_counterup.php:326
+#: inc/elementor/widgets/counterup/Uta_counterup.php:325
 msgid "Box Height"
 msgstr ""
 
-#: inc/elementor/widgets/counterup/Uta_counterup.php:359
+#: inc/elementor/widgets/counterup/Uta_counterup.php:358
 msgid "Font Size"
 msgstr ""
 
-#: inc/elementor/widgets/counterup/Uta_counterup.php:386
+#: inc/elementor/widgets/counterup/Uta_counterup.php:385
 msgid "NUMBER"
 msgstr ""
 
@@ -1200,64 +1281,62 @@ msgstr ""
 msgid "UTA Infobox"
 msgstr ""
 
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:76
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:73
 msgid "Service Item"
 msgstr ""
 
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:95
-#: inc/elementor/widgets/team/Uta_Team.php:171
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:92
+#: inc/elementor/widgets/team/Uta_Team.php:181
 msgid "Style-9"
 msgstr ""
 
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:96
-#: inc/elementor/widgets/team/Uta_Team.php:172
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:93
+#: inc/elementor/widgets/team/Uta_Team.php:182
 msgid "Style-10"
 msgstr ""
 
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:97
-#: inc/elementor/widgets/team/Uta_Team.php:173
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:94
+#: inc/elementor/widgets/team/Uta_Team.php:183
 msgid "Style-11"
 msgstr ""
 
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:98
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:95
 msgid "Style-12"
 msgstr ""
 
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:121
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:118
 msgid "Design"
 msgstr ""
 
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:128
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:125
 msgid "Text"
 msgstr ""
 
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:130
-msgid ""
-"Lorem ipsum dummy text in print and website industry are usually use in "
-"these section"
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:127
+msgid "Lorem ipsum dummy text in print and website industry are usually use in these section"
 msgstr ""
 
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:143
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:140
 msgid "Info Box"
 msgstr ""
 
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:239
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:356
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:236
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:353
 msgid "Hover Background"
 msgstr ""
 
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:257
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:254
 msgid "Icon Box"
 msgstr ""
 
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:334
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:484
-#: inc/elementor/widgets/infobox/Uta_Infobox.php:587
-#: inc/elementor/widgets/team/Uta_Team.php:912
-#: inc/elementor/widgets/team/Uta_Team.php:1055
-#: inc/elementor/widgets/team/Uta_Team.php:1178
-#: inc/elementor/widgets/team/Uta_Team.php:1270
-#: inc/elementor/widgets/team/Uta_Team.php:1361
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:331
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:480
+#: inc/elementor/widgets/infobox/Uta_Infobox.php:582
+#: inc/elementor/widgets/team/Uta_Team.php:921
+#: inc/elementor/widgets/team/Uta_Team.php:1063
+#: inc/elementor/widgets/team/Uta_Team.php:1185
+#: inc/elementor/widgets/team/Uta_Team.php:1276
+#: inc/elementor/widgets/team/Uta_Team.php:1366
 msgid "Hover Color"
 msgstr ""
 
@@ -1265,290 +1344,112 @@ msgstr ""
 msgid "UTA Pricing"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:77
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:67
+msgid "Pricing"
+msgstr ""
+
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:74
 msgid "Pricing Style"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:101
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:373
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:98
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:369
 msgid "Price"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:110
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:418
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:107
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:413
 msgid "Currency"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:112
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:109
 msgid "$"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:119
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:463
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:116
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:457
 msgid "Package"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:123
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:120
 msgid "Daily"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:124
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:121
 msgid "Weekly"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:125
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:122
 msgid "Monthly"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:126
-msgid "Yealry"
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:123
+msgid "Yearly"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:127
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:124
 msgid "None"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:137
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:134
 msgid "Feature"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:139
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:163
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:136
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:160
 msgid "10 Free Domain Names"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:146
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:143
 msgid "Feature List"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:151
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:148
 msgid "5GB Storage Space"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:154
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:151
 msgid "20GB Monthly Bandwidth"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:157
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:154
 msgid "My SQL Databases"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:160
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:157
 msgid "100 Email Account"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:173
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:170
 msgid "button text"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:182
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:179
 msgid "button URL"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:191
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:188
 msgid "Active Table"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:193
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:144
-msgid "On"
-msgstr ""
-
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:194
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:145
-msgid "Off"
-msgstr ""
-
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:203
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:200
 msgid "Active Title"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:216
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:213
 msgid "Pricing Box"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:356
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:352
 msgid "Title Box"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:507
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:500
 msgid "Active Badge Style"
 msgstr ""
 
-#: inc/elementor/widgets/pricing/Uta_Pricing.php:613
+#: inc/elementor/widgets/pricing/Uta_Pricing.php:605
 msgid "Feature List Style"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:19
-msgid "UTA Product Grid"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:84
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:85
-msgid "Product Settings"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:93
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:94
-msgid ""
-"<strong>WooCommerce</strong> is not installed/activated on your site. Please "
-"install and activate <a href=\"plugin-install.php?"
-"s=woocommerce&tab=search&type=term\" target=\"_blank\">WooCommerce</a> first."
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:102
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:103
-msgid "Filter By"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:106
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:107
-msgid "Recent Products"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:107
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:108
-msgid "Featured Products"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:108
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:109
-msgid "Best Selling Products"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:109
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:110
-msgid "Sale Products"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:110
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:111
-msgid "Top Rated Products"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:137
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:134
-msgid "Products Count"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:150
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:147
-msgid "Product Categories"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:161
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:158
-msgid "Offset"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:183
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:200
-msgid "Style Preset"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:188
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:205
-msgid "Simple Style"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:197
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:214
-msgid "Show Product Rating?"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:210
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:226
-msgid "Products Styles"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:218
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:234
-msgid "Content Background Color"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:271
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:287
-msgid "Color &amp; Typography"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:279
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:295
-msgid "Product Title"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:287
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:303
-msgid "Product Title Color"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:307
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:353
-msgid "Product Price"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:315
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:361
-msgid "Product Price Color"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:335
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:383
-msgid "Star Rating"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:343
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:391
-msgid "Rating Color"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:364
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:414
-msgid "Sale Badge"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:372
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:422
-msgid "Sale Badge Color"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:384
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:434
-msgid "Sale Badge Background"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:405
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:455
-msgid "Stock Out Badge"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:413
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:463
-msgid "Stock Out Badge Color"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:425
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:475
-msgid "Stock Out Badge Background"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:447
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:499
-msgid "Add to Cart Button Styles"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:459
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:510
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:511
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:560
-msgid "Button Color"
-msgstr ""
-
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:473
-#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:524
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:523
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:574
-#: inc/elementor/widgets/search/Uta_Search.php:168
-msgid "Button Background Color"
 msgstr ""
 
 #: inc/elementor/widgets/product-grid/template/Product_Grid.php:32
@@ -1571,184 +1472,360 @@ msgstr ""
 msgid "<p class=\"no-posts-found\">No posts found!</p>"
 msgstr ""
 
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:19
+msgid "UTA Product Grid"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:81
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:82
+msgid "Product Settings"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:90
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:91
+msgid "<strong>WooCommerce</strong> is not installed/activated on your site. Please install and activate <a href=\"plugin-install.php?s=woocommerce&tab=search&type=term\" target=\"_blank\">WooCommerce</a> first."
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:99
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:100
+msgid "Filter By"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:103
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:104
+msgid "Recent Products"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:104
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:105
+msgid "Featured Products"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:105
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:106
+msgid "Best Selling Products"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:106
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:107
+msgid "Sale Products"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:107
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:108
+msgid "Top Rated Products"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:134
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:131
+msgid "Products Count"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:147
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:144
+msgid "Product Categories"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:158
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:155
+msgid "Offset"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:180
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:197
+msgid "Style Preset"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:185
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:202
+msgid "Simple Style"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:194
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:211
+msgid "Show Product Rating?"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:207
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:223
+msgid "Products Styles"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:215
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:231
+msgid "Content Background Color"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:268
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:284
+msgid "Color &amp; Typography"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:276
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:292
+msgid "Product Title"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:284
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:300
+msgid "Product Title Color"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:304
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:350
+msgid "Product Price"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:312
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:358
+msgid "Product Price Color"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:332
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:380
+msgid "Star Rating"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:340
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:388
+msgid "Rating Color"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:361
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:411
+msgid "Sale Badge"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:369
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:419
+msgid "Sale Badge Color"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:381
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:431
+msgid "Sale Badge Background"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:402
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:452
+msgid "Stock Out Badge"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:410
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:460
+msgid "Stock Out Badge Color"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:422
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:472
+msgid "Stock Out Badge Background"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:444
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:496
+msgid "Add to Cart Button Styles"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:456
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:507
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:508
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:557
+msgid "Button Color"
+msgstr ""
+
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:470
+#: inc/elementor/widgets/product-grid/Uta_Product_Gird.php:521
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:520
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:571
+#: inc/elementor/widgets/search/UTA_Search.php:165
+msgid "Button Background Color"
+msgstr ""
+
 #: inc/elementor/widgets/product-list/Uta_Product_List.php:20
 msgid "UTA Product List"
 msgstr ""
 
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:180
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:177
 msgid "Show Product Excerpt?"
 msgstr ""
 
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:190
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:187
 msgid "Excerpt Word Limit"
 msgstr ""
 
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:324
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:321
 msgid "Product Content"
 msgstr ""
 
-#: inc/elementor/widgets/product-list/Uta_Product_List.php:332
+#: inc/elementor/widgets/product-list/Uta_Product_List.php:329
 msgid "Product Content Color"
 msgstr ""
 
-#: inc/elementor/widgets/search/Uta_Search.php:16
+#: inc/elementor/widgets/search/UTA_Search.php:16
 msgid "UTA Product Search"
 msgstr ""
 
-#: inc/elementor/widgets/search/Uta_Search.php:70
+#: inc/elementor/widgets/search/UTA_Search.php:67
 msgid "Product Search Settings"
 msgstr ""
 
-#: inc/elementor/widgets/search/Uta_Search.php:78
+#: inc/elementor/widgets/search/UTA_Search.php:75
 msgid "Placeholder Text"
 msgstr ""
 
-#: inc/elementor/widgets/search/Uta_Search.php:80
+#: inc/elementor/widgets/search/UTA_Search.php:77
 msgid "Search Product Here..."
 msgstr ""
 
-#: inc/elementor/widgets/search/Uta_Search.php:87
+#: inc/elementor/widgets/search/UTA_Search.php:84
 msgid "Category Width"
 msgstr ""
 
-#: inc/elementor/widgets/search/Uta_Search.php:120
+#: inc/elementor/widgets/search/UTA_Search.php:117
 msgid "Search Bar Width"
 msgstr ""
 
-#: inc/elementor/widgets/search/Uta_Search.php:160
+#: inc/elementor/widgets/search/UTA_Search.php:157
 msgid "Search Style"
 msgstr ""
 
-#: inc/elementor/widgets/search/Uta_Search.php:199
+#: inc/elementor/widgets/search/UTA_Search.php:196
 msgid "All Categories"
 msgstr ""
 
-#: inc/elementor/widgets/search/Uta_Search.php:219
+#: inc/elementor/widgets/search/UTA_Search.php:216
 msgid "Search"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:32
+#: inc/elementor/widgets/team/Uta_Team.php:34
 msgid "UTA Team"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:148
+#: inc/elementor/widgets/team/Uta_Team.php:150
+#: inc/elementor/widgets/team/Uta_Team.php:388
+msgid "Team"
+msgstr ""
+
+#: inc/elementor/widgets/team/Uta_Team.php:158
 msgid "Choose photo"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:159
-#: inc/elementor/widgets/team/Uta_Team.php:244
+#: inc/elementor/widgets/team/Uta_Team.php:169
+#: inc/elementor/widgets/team/Uta_Team.php:254
 msgid "Team Style"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:183
-#: inc/elementor/widgets/team/Uta_Team.php:803
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:106
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:482
+#: inc/elementor/widgets/team/Uta_Team.php:193
+#: inc/elementor/widgets/team/Uta_Team.php:813
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:103
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:478
 msgid "Name"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:185
+#: inc/elementor/widgets/team/Uta_Team.php:195
 msgid "John Doe"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:192
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:115
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:526
+#: inc/elementor/widgets/team/Uta_Team.php:202
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:112
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:521
 msgid "Designation"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:194
+#: inc/elementor/widgets/team/Uta_Team.php:204
 msgid "App Developer"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:202
-#: inc/elementor/widgets/team/Uta_Team.php:1090
+#: inc/elementor/widgets/team/Uta_Team.php:212
+#: inc/elementor/widgets/team/Uta_Team.php:1098
 msgid "Description"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:204
+#: inc/elementor/widgets/team/Uta_Team.php:214
 msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:216
-#: inc/elementor/widgets/team/Uta_Team.php:1207
+#: inc/elementor/widgets/team/Uta_Team.php:226
+#: inc/elementor/widgets/team/Uta_Team.php:1214
 msgid "Email"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:218
+#: inc/elementor/widgets/team/Uta_Team.php:228
 msgid "info@team.com"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:230
-#: inc/elementor/widgets/team/Uta_Team.php:1295
+#: inc/elementor/widgets/team/Uta_Team.php:240
+#: inc/elementor/widgets/team/Uta_Team.php:1301
 msgid "Phone"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:232
+#: inc/elementor/widgets/team/Uta_Team.php:242
 msgid "+11 01485 988"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:252
+#: inc/elementor/widgets/team/Uta_Team.php:262
 msgid "Fade In Left"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:253
+#: inc/elementor/widgets/team/Uta_Team.php:263
 msgid "Fade In Right"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:254
+#: inc/elementor/widgets/team/Uta_Team.php:264
 msgid "Fade In Up"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:255
+#: inc/elementor/widgets/team/Uta_Team.php:265
 msgid "Fade In Down"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:269
+#: inc/elementor/widgets/team/Uta_Team.php:279
 msgid "Social Icon"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:281
+#: inc/elementor/widgets/team/Uta_Team.php:291
 msgid "Socia URL"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:296
+#: inc/elementor/widgets/team/Uta_Team.php:306
 msgid "social profile"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:299
+#: inc/elementor/widgets/team/Uta_Team.php:309
 msgid "Social Item"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:487
+#: inc/elementor/widgets/team/Uta_Team.php:497
 msgid "Animated Border"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:504
+#: inc/elementor/widgets/team/Uta_Team.php:514
 msgid "Animated Border Height"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:947
+#: inc/elementor/widgets/team/Uta_Team.php:956
+#: inc/modules-list.php:300
+#: inc/modules-list.php:427
 msgid "Position"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:1386
+#: inc/elementor/widgets/team/Uta_Team.php:1391
 msgid "Social"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:1476
+#: inc/elementor/widgets/team/Uta_Team.php:1481
 msgid "Height"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:1513
+#: inc/elementor/widgets/team/Uta_Team.php:1518
 msgid "Icon Color"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:1539
+#: inc/elementor/widgets/team/Uta_Team.php:1544
 msgid "Social Area Background"
 msgstr ""
 
-#: inc/elementor/widgets/team/Uta_Team.php:1767
+#: inc/elementor/widgets/team/Uta_Team.php:1772
 msgid "Team Overly"
 msgstr ""
 
@@ -1756,36 +1833,41 @@ msgstr ""
 msgid "UTA Testimonials"
 msgstr ""
 
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:67
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:64
 msgid "Testimonials"
 msgstr ""
 
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:75
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:72
 msgid "Testimonial Style"
 msgstr ""
 
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:95
-#: inc/elementor/widgets/video/Uta_Video.php:87
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:92
+#: inc/elementor/widgets/video/Uta_Video.php:84
 msgid "Choose Photo"
 msgstr ""
 
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:131
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:120
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:179
+msgid "Testimonial"
+msgstr ""
+
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:128
 msgid "Testimonial List"
 msgstr ""
 
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:142
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:139
 msgid "Show Ratings"
 msgstr ""
 
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:165
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:162
 msgid "Show Dots"
 msgstr ""
 
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:266
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:263
 msgid "Content Box"
 msgstr ""
 
-#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:350
+#: inc/elementor/widgets/testimonials/Uta_Testimonials.php:347
 msgid "Bootom Background"
 msgstr ""
 
@@ -1793,15 +1875,15 @@ msgstr ""
 msgid "UTA Title"
 msgstr ""
 
-#: inc/elementor/widgets/title/Uta_Title.php:91
+#: inc/elementor/widgets/title/Uta_Title.php:88
 msgid "Latest portfolio"
 msgstr ""
 
-#: inc/elementor/widgets/title/Uta_Title.php:99
+#: inc/elementor/widgets/title/Uta_Title.php:96
 msgid "Sub Title"
 msgstr ""
 
-#: inc/elementor/widgets/title/Uta_Title.php:101
+#: inc/elementor/widgets/title/Uta_Title.php:98
 msgid "Nemo enim ipsam voluptatem quia voluptas aspernatur"
 msgstr ""
 
@@ -1809,35 +1891,35 @@ msgstr ""
 msgid "UTA Image Comparison"
 msgstr ""
 
-#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:80
+#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:77
 msgid "Before After Slider"
 msgstr ""
 
-#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:118
+#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:115
 msgid "Direction"
 msgstr ""
 
-#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:122
+#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:119
 msgid "Horizontal"
 msgstr ""
 
-#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:123
+#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:120
 msgid "Vertical"
 msgstr ""
 
-#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:141
+#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:138
 msgid "Before Label"
 msgstr ""
 
-#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:143
+#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:140
 msgid "Before"
 msgstr ""
 
-#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:160
+#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:157
 msgid "After Label"
 msgstr ""
 
-#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:162
+#: inc/elementor/widgets/twentytwenty/Uta_Twentytwenty.php:159
 msgid "After"
 msgstr ""
 
@@ -1845,14 +1927,468 @@ msgstr ""
 msgid "UTA Video"
 msgstr ""
 
-#: inc/elementor/widgets/video/Uta_Video.php:79
+#: inc/elementor/widgets/video/Uta_Video.php:76
 msgid "Video Image"
 msgstr ""
 
-#: inc/elementor/widgets/video/Uta_Video.php:98
+#: inc/elementor/widgets/video/Uta_Video.php:95
 msgid "Overlay"
 msgstr ""
 
-#: inc/elementor/widgets/video/Uta_Video.php:107
+#: inc/elementor/widgets/video/Uta_Video.php:104
 msgid "Play Button URL"
+msgstr ""
+
+#: inc/modules-list.php:23
+msgid "Section Title"
+msgstr ""
+
+#: inc/modules-list.php:24
+msgid "Headings with a subtitle and separator styles."
+msgstr ""
+
+#: inc/modules-list.php:33
+msgid "Single or double buttons, with hover styles and video popup."
+msgstr ""
+
+#: inc/modules-list.php:41
+msgid "Infobox"
+msgstr ""
+
+#: inc/modules-list.php:42
+msgid "Icon, title and text boxes for services and features."
+msgstr ""
+
+#: inc/modules-list.php:50
+msgid "Pricing Table"
+msgstr ""
+
+#: inc/modules-list.php:51
+msgid "Pricing plans with features and a call to action."
+msgstr ""
+
+#: inc/modules-list.php:59
+msgid "Team Member"
+msgstr ""
+
+#: inc/modules-list.php:60
+msgid "Team cards with photo, role and social links."
+msgstr ""
+
+#: inc/modules-list.php:68
+msgid "Testimonial Slider"
+msgstr ""
+
+#: inc/modules-list.php:69
+msgid "Customer reviews with ratings in a slider."
+msgstr ""
+
+#: inc/modules-list.php:77
+msgid "Blockquote"
+msgstr ""
+
+#: inc/modules-list.php:78
+msgid "Styled quotes with an author."
+msgstr ""
+
+#: inc/modules-list.php:87
+msgid "Collapsible content for FAQs and long pages."
+msgstr ""
+
+#: inc/modules-list.php:96
+msgid "Numbers that count up as they scroll into view."
+msgstr ""
+
+#: inc/modules-list.php:104
+msgid "Company Logos"
+msgstr ""
+
+#: inc/modules-list.php:105
+msgid "Client or partner logos in a slider."
+msgstr ""
+
+#: inc/modules-list.php:113
+msgid "Image Comparison"
+msgstr ""
+
+#: inc/modules-list.php:114
+msgid "Before and after images with a drag handle."
+msgstr ""
+
+#: inc/modules-list.php:122
+msgid "Video Popup"
+msgstr ""
+
+#: inc/modules-list.php:123
+msgid "A play button that opens a video in a popup."
+msgstr ""
+
+#: inc/modules-list.php:131
+msgid "Blog Posts"
+msgstr ""
+
+#: inc/modules-list.php:132
+msgid "Your latest posts in a grid."
+msgstr ""
+
+#: inc/modules-list.php:140
+msgid "Product Grid"
+msgstr ""
+
+#: inc/modules-list.php:141
+msgid "WooCommerce products in a grid, by category or tag."
+msgstr ""
+
+#: inc/modules-list.php:150
+msgid "Product List"
+msgstr ""
+
+#: inc/modules-list.php:151
+msgid "WooCommerce products in a compact list."
+msgstr ""
+
+#: inc/modules-list.php:160
+msgid "Product Search"
+msgstr ""
+
+#: inc/modules-list.php:161
+msgid "A search box for WooCommerce products."
+msgstr ""
+
+#: inc/modules-list.php:170
+msgid "Countdown"
+msgstr ""
+
+#: inc/modules-list.php:171
+msgid "Countdown timers in five layouts for offers and launches."
+msgstr ""
+
+#: inc/modules-list.php:179
+msgid "Hide Prices"
+msgstr ""
+
+#: inc/modules-list.php:180
+msgid "Hide product prices, for everyone or only for visitors who are not logged in."
+msgstr ""
+
+#: inc/modules-list.php:188
+msgid "Hide prices for"
+msgstr ""
+
+#: inc/modules-list.php:191
+msgid "Everyone"
+msgstr ""
+
+#: inc/modules-list.php:192
+msgid "Visitors who are not logged in"
+msgstr ""
+
+#: inc/modules-list.php:197
+msgid "Text shown in place of the price"
+msgstr ""
+
+#: inc/modules-list.php:198
+msgid "Leave empty to show nothing."
+msgstr ""
+
+#: inc/modules-list.php:203
+msgid "Catalog Mode"
+msgstr ""
+
+#: inc/modules-list.php:204
+msgid "Show products without letting anyone buy them."
+msgstr ""
+
+#: inc/modules-list.php:211
+msgid "Direct Checkout"
+msgstr ""
+
+#: inc/modules-list.php:212
+msgid "Send customers to checkout as soon as they add a product."
+msgstr ""
+
+#: inc/modules-list.php:219
+msgid "Hide Related Products"
+msgstr ""
+
+#: inc/modules-list.php:220
+msgid "Remove the related products section from product pages."
+msgstr ""
+
+#: inc/modules-list.php:227
+msgid "Show Empty Star Ratings"
+msgstr ""
+
+#: inc/modules-list.php:228
+msgid "Show empty stars on products that have no reviews yet."
+msgstr ""
+
+#: inc/modules-list.php:235
+msgid "Free Shipping Bar"
+msgstr ""
+
+#: inc/modules-list.php:236
+msgid "Tell customers how much more to spend for free shipping."
+msgstr ""
+
+#: inc/modules-list.php:243
+msgid "Sticky Add to Cart"
+msgstr ""
+
+#: inc/modules-list.php:244
+msgid "Keep the buy button in view while customers scroll a product page."
+msgstr ""
+
+#: inc/modules-list.php:251
+msgid "Quick View"
+msgstr ""
+
+#: inc/modules-list.php:252
+msgid "Let customers see and buy a product without leaving the shop page."
+msgstr ""
+
+#: inc/modules-list.php:259
+msgid "Checkout Order Bump"
+msgstr ""
+
+#: inc/modules-list.php:260
+msgid "Offer one more product at checkout, with a discount, in a single tick."
+msgstr ""
+
+#: inc/modules-list.php:267
+msgid "Order Country Map"
+msgstr ""
+
+#: inc/modules-list.php:268
+msgid "See on a world map where your orders come from."
+msgstr ""
+
+#: inc/modules-list.php:277
+msgid "WhatsApp Chat Button"
+msgstr ""
+
+#: inc/modules-list.php:278
+msgid "A floating button that opens a WhatsApp chat with you."
+msgstr ""
+
+#: inc/modules-list.php:285
+msgid "WhatsApp number"
+msgstr ""
+
+#: inc/modules-list.php:286
+msgid "With the country code. The button stays hidden until a number is set."
+msgstr ""
+
+#: inc/modules-list.php:291
+msgid "First message, already typed for the visitor"
+msgstr ""
+
+#: inc/modules-list.php:295
+msgid "On product pages, add the product name and link to the message"
+msgstr ""
+
+#: inc/modules-list.php:303
+#: inc/modules-list.php:430
+msgid "Bottom right"
+msgstr ""
+
+#: inc/modules-list.php:304
+#: inc/modules-list.php:431
+msgid "Bottom left"
+msgstr ""
+
+#: inc/modules-list.php:310
+msgid "Recent Sales Popup"
+msgstr ""
+
+#: inc/modules-list.php:311
+msgid "Show real recent orders in a small popup, without customer names."
+msgstr ""
+
+#: inc/modules-list.php:321
+msgid "Build a template once and show it anywhere with a shortcode."
+msgstr ""
+
+#: inc/modules-list.php:327
+msgid "Duplicate Posts & Pages"
+msgstr ""
+
+#: inc/modules-list.php:328
+msgid "Copy a post, page or Elementor design as a draft in one click."
+msgstr ""
+
+#: inc/modules-list.php:334
+msgid "Classic Editor"
+msgstr ""
+
+#: inc/modules-list.php:335
+msgid "Edit posts, pages and products in the classic editor."
+msgstr ""
+
+#: inc/modules-list.php:342
+msgid "Also use the classic widgets screen"
+msgstr ""
+
+#: inc/modules-list.php:347
+msgid "Disable Comments"
+msgstr ""
+
+#: inc/modules-list.php:348
+msgid "Close comments and hide them everywhere. Product reviews keep working."
+msgstr ""
+
+#: inc/modules-list.php:356
+msgid "Hide Admin Bar"
+msgstr ""
+
+#: inc/modules-list.php:357
+msgid "Hide the WordPress bar on the front of the site."
+msgstr ""
+
+#: inc/modules-list.php:364
+msgid "Keep the bar for administrators"
+msgstr ""
+
+#: inc/modules-list.php:369
+msgid "Maintenance Mode"
+msgstr ""
+
+#: inc/modules-list.php:370
+msgid "Show visitors a \"be right back\" page while you work. Editors still see the site."
+msgstr ""
+
+#: inc/modules-list.php:377
+msgid "Heading"
+msgstr ""
+
+#: inc/modules-list.php:378
+msgid "We will be right back"
+msgstr ""
+
+#: inc/modules-list.php:382
+msgid "Message"
+msgstr ""
+
+#: inc/modules-list.php:383
+msgid "We are making some improvements. Please check back soon."
+msgstr ""
+
+#: inc/modules-list.php:387
+msgid "Background colour"
+msgstr ""
+
+#: inc/modules-list.php:393
+msgid "Header & Footer Code"
+msgstr ""
+
+#: inc/modules-list.php:394
+msgid "Add Analytics, pixels or CSS without editing the theme."
+msgstr ""
+
+#: inc/modules-list.php:401
+msgid "Before </head>"
+msgstr ""
+
+#: inc/modules-list.php:405
+msgid "After <body>"
+msgstr ""
+
+#: inc/modules-list.php:409
+msgid "Before </body>"
+msgstr ""
+
+#: inc/modules-list.php:414
+msgid "Scroll to Top"
+msgstr ""
+
+#: inc/modules-list.php:415
+msgid "A small button that takes visitors back to the top."
+msgstr ""
+
+#: inc/modules-list.php:422
+msgid "Button colour"
+msgstr ""
+
+#: inc/modules-list.php:439
+msgid "Clean Up WordPress"
+msgstr ""
+
+#: inc/modules-list.php:440
+msgid "Remove emoji scripts, embeds and other extras most sites never use."
+msgstr ""
+
+#: inc/modules-list.php:447
+msgid "Remove emoji scripts"
+msgstr ""
+
+#: inc/modules-list.php:452
+msgid "Remove the script that lets other sites embed your posts"
+msgstr ""
+
+#: inc/modules-list.php:457
+msgid "Hide the WordPress version"
+msgstr ""
+
+#: inc/modules-list.php:462
+msgid "Turn off XML-RPC logins"
+msgstr ""
+
+#: inc/modules-list.php:463
+msgid "Leave this off if you use the WordPress mobile app or Jetpack."
+msgstr ""
+
+#: inc/Uta-Helpers.php:102
+#: inc/Uta_Admin.php:60
+msgid "Theme Addons"
+msgstr ""
+
+#. translators: %s: module name.
+#: inc/Uta_Admin.php:99
+#, php-format
+msgid "%s is on."
+msgstr ""
+
+#. translators: %s: module name.
+#: inc/Uta_Admin.php:101
+#, php-format
+msgid "%s is off."
+msgstr ""
+
+#. translators: %d: number of modules.
+#: inc/Uta_Admin.php:103
+#, php-format
+msgid "%d modules saved."
+msgstr ""
+
+#: inc/Uta_Admin.php:104
+msgid "Settings saved."
+msgstr ""
+
+#: inc/Uta_Admin.php:105
+msgid "Not saved. Reload the page and try again."
+msgstr ""
+
+#: inc/Uta_Admin.php:106
+msgid "Saving…"
+msgstr ""
+
+#: inc/Uta_Admin.php:132
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: inc/Uta_Admin.php:150
+msgid "This module is not available."
+msgstr ""
+
+#: inc/Uta_Admin.php:165
+#: inc/Uta_Admin.php:193
+msgid "This module has no settings."
+msgstr ""
+
+#: inc/Uta_Admin.php:265
+msgid "Your account is not allowed to edit raw code on this site."
+msgstr ""
+
+#: inc/Uta_Admin.php:282
+msgid "Upgrade to Pro"
 msgstr ""

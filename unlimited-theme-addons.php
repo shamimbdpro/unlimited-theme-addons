@@ -2,32 +2,65 @@
 /**
 * Plugin Name: Unlimited Theme Addons
 * Plugin URI: https://codepopular.com/unlimited-theme-addons
-* Description: Unlimited theme addons is very useful plugin to get amazing features for your website . if you are Looking to add extra functionality to the Elementor page builder then this plugin will be help for you.
-* Version: 1.2.3
+* Description: Elementor widgets, WooCommerce tools and site features in one plugin. Switch on only what you need; nothing else loads.
+* Version: 1.3.0
 * Author: codepopular
 * Author URI: https://www.codepopular.com
 * Text Domain: unlimited-theme-addons
 * License: GPL-2.0-or-later
 * Domain Path: /languages
 * WP Requirement & Test
-* Requires at least: 4.0
-* Tested up to: 6.7
-* Requires PHP: 5.6
+* Requires at least: 6.0
+* Tested up to: 7.2
+* Requires PHP: 7.4
 */
+
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
 
 define('UTA_PLUGIN_FILE', __FILE__);
 define('UTA_PLUGIN_BASENAME', plugin_basename(__FILE__));
 define('UTA_PLUGIN_PATH', trailingslashit(plugin_dir_path(__FILE__)));
 define('UTA_PLUGIN_URL', trailingslashit(plugins_url('/', __FILE__)));
-define('UTA_PLUGIN_VERSION', '1.2.3');
+define('UTA_PLUGIN_VERSION', '1.3.0');
 
 /**----------------------------------------------------------------*/
 /* Include all file
 /*-----------------------------------------------------------------*/
 
 /**
+ * Remember that this is a new install, so the upgrade step below is skipped.
  *
+ * @return void
  */
+function uta_plugin_activate() {
+    if ( false === get_option( 'uta_version' ) && false === get_option( 'unlimited_theme_addons_active_widgets' ) && false === get_option( 'unlimited_theme_addons_active_addons' ) ) {
+        update_option( 'uta_version', UTA_PLUGIN_VERSION );
+    }
+}
+register_activation_hook( __FILE__, 'uta_plugin_activate' );
+
+/**
+ * Keep sites looking the same after an update.
+ *
+ * Before 1.3.0 empty stars were always shown on unrated products. That is a module now,
+ * so it is switched on for sites that had it and stays off on new sites.
+ *
+ * @return void
+ */
+function uta_plugin_upgrade() {
+    $version = get_option( 'uta_version' );
+    if ( UTA_PLUGIN_VERSION === $version ) {
+        return;
+    }
+    if ( false === $version ) {
+        Uta_Modules::set_states( array( 'wc-empty-stars' => true ) );
+    }
+    update_option( 'uta_version', UTA_PLUGIN_VERSION );
+}
+add_action( 'after_setup_theme', 'uta_plugin_upgrade', 19 );
+
 include_once(dirname( __FILE__ ). '/inc/Uta_Loader.php');
 
 if ( function_exists( 'unlimited_theme_addons_run' ) ) {

@@ -28,12 +28,9 @@ class Uta_Accordion extends Widget_Base
    *
    * @return string
    */
-  // public function get_style_depends()
-  // {
-  //   $styles = ['uta-button'];
-
-  //   return $styles;
-  // }
+    public function get_style_depends(): array {
+        return [ 'font-awesome', 'uta-accordion' ];
+    }
 
   /**
    * Widget script.
@@ -788,5 +785,3 @@ class Uta_Accordion extends Widget_Base
    }
 
 }
-
-Plugin::instance()->widgets_manager->register_widget_type( new Uta_Accordion() );

@@ -25,12 +25,9 @@ class Uta_Title extends Widget_Base
     * 
     * @return string
     */
-   // public function get_style_depends()
-   // {
-   //    $styles = ['uta-title'];
-
-   //    return $styles;
-   // }
+    public function get_style_depends(): array {
+        return [ 'uta-title' ];
+    }
 
    /**
     * Widget script.
@@ -148,5 +145,3 @@ class Uta_Title extends Widget_Base
 <?php
    }
 }
-
-Plugin::instance()->widgets_manager->register_widget_type(new Uta_Title());

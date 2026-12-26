@@ -4,7 +4,7 @@
 	<?php endif; ?>
 <h4 <?php echo $this->get_render_attribute_string('title'); ?>><?php echo esc_html($pricing_title); //phpcs:ignore ?></h4>
 <h2 <?php echo $this->get_render_attribute_string('price'); //phpcs:ignore ?>>
-    <span class="uta-currency"><?php echo $settings['currency']; ?></span><?php echo esc_html($settings['price']); //phpcs:ignore ?>
+    <span class="uta-currency"><?php echo esc_html( $settings['currency'] ); ?></span><?php echo esc_html($settings['price']); //phpcs:ignore ?>
 </h2>
 
 <?php if ( 'none' !== $settings['package'] ) : ?>

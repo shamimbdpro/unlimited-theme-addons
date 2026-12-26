@@ -25,12 +25,9 @@ class Uta_Pricing extends Widget_Base
      *
      * @return string
      */
-    // public function get_style_depends()
-    // {
-    //     $styles = ['uta-pricing'];
-
-    //     return $styles;
-    // }
+    public function get_style_depends(): array {
+        return [ 'font-awesome', 'uta-pricing' ];
+    }
 
     /**
      * Widget script.
@@ -118,12 +115,12 @@ class Uta_Pricing extends Widget_Base
             [
                 'label'   => __('Package', 'unlimited-theme-addons'),
                 'type'    => Controls_Manager::SELECT,
-                'default' => 'Yealry',
+                'default' => 'Yearly',
                 'options' => [
                     'Daily'   => __('Daily', 'unlimited-theme-addons'),
                     'Weekly'  => __('Weekly', 'unlimited-theme-addons'),
                     'Monthly' => __('Monthly', 'unlimited-theme-addons'),
-                    'Yealry'  => __('Yealry', 'unlimited-theme-addons'),
+                    'Yearly'  => __('Yearly', 'unlimited-theme-addons'),
                     'none'    => __('None', 'unlimited-theme-addons'),
                 ],
             ]
@@ -859,6 +856,11 @@ class Uta_Pricing extends Widget_Base
 
         $settings = $this->get_settings_for_display();
 
+        // Pages saved before 1.3.0 can hold the old misspelled value.
+        if ( 'Yealry' === $settings['package'] ) {
+            $settings['package'] = 'Yearly';
+        }
+
         //Inline Editing
         $this->add_inline_editing_attributes('title', 'basic');
         $this->add_inline_editing_attributes('price', 'basic');
@@ -886,5 +888,3 @@ class Uta_Pricing extends Widget_Base
         echo '</div>';
     }
 }
-
-Plugin::instance()->widgets_manager->register_widget_type(new Uta_Pricing());
